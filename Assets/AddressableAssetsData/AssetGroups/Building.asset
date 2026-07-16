@@ -1,0 +1,95 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: Building
+  m_EditorClassIdentifier: Unity.Addressables.Editor::UnityEditor.AddressableAssets.Settings.AddressableAssetGroup
+  m_GroupName: Building
+  m_GUID: aeab85197faa7774a984ad2e3603ac5c
+  m_SerializeEntries:
+  - m_GUID: 069b908df8acd7a4784153ee05dee743
+    m_Address: Assets/Prefabs/Building/Note.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - building
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1fbebbbf4250d054c9728c6e59f601b4
+    m_Address: Assets/Prefabs/Building/Soil.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - building
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4bb6cad8d3d54c84d94471c044d29056
+    m_Address: Assets/Prefabs/Building/CraftingStation.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - building
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4bc538639bdc91c4d91271ab1ceedcf3
+    m_Address: Assets/Prefabs/Building/Chest.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - building
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4f3f899c61fcdec46a540e80be292ab2
+    m_Address: Assets/Prefabs/Building/RockerLaucher.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - building
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5a6dc892c623d804faa172fa422bbc9c
+    m_Address: Assets/Prefabs/Building/Canon.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - building
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 68a195a2d9690d141a1c0660a604c4e3
+    m_Address: Assets/Prefabs/Building/Lamp.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - building
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a1645f40e55d4d445983c244e56595f3
+    m_Address: Assets/Prefabs/Building/Pump.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - building
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: bc0198bf72584784d807c6c2331dcd9b
+    m_Address: Assets/Prefabs/Building/Gatling.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - building
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: da4fe6ccdb613984f901905c1adca8d9
+    m_Address: Assets/Prefabs/Building/Havester.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - building
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f175d002d4511934e9350a677e291dcd
+    m_Address: Assets/Prefabs/Building/Bioreactor.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - building
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f40b62e76024aa34593780509c0813f6
+    m_Address: Assets/Prefabs/Building/sprinkler.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - building
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: 64cfca9904dfcd647adebf42ead0139c, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: e153c6713416f4548859dae8de330681, type: 2}
+    - {fileID: 11400000, guid: e13ba8f57d3eaeb4fa494c1dbdfee0e7, type: 2}

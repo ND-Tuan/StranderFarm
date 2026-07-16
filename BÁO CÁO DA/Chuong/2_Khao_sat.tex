@@ -1,0 +1,197 @@
+\documentclass[../DoAn.tex]{subfiles}
+\begin{document}
+
+Chương này tập trung trình bày kết quả khảo sát hiện trạng các dòng trò chơi có cơ chế tương tự trên thị trường, từ đó định hình các chức năng tổng quan cần phát triển cho dự án \textbf{Stranded Farm}. Nội dung tiếp theo cũng sẽ phân tích chi tiết quy trình nghiệp vụ tuần hoàn cốt lõi của hệ thống trò chơi.
+
+\section{Khảo sát hiện trạng}
+\label{section:2.1}
+Để xây dựng một trò chơi kết hợp đa thể loại đạt được sự cân bằng và lôi cuốn, nghiên cứu tiến hành khảo sát và đánh giá ưu - nhược điểm của ba sản phẩm tiêu biểu đại diện cho ba cơ chế cốt lõi: Mô phỏng nông trại , Phòng thủ căn cứ và Sinh tồn.
+
+\subsection{Các sản phẩm khảo sát}
+
+\textbf{Stardew Valley (Thể loại Farming Simulation):}
+
+\textit{Ưu điểm:} Hệ thống trồng trọt, thu hoạch và giao dịch vô cùng chuyên sâu; vòng lặp ngày-đêm tạo áp lực thời gian vừa phải; hệ thống tương tác với NPC (giao dịch, tặng quà) rất tự nhiên và có chiều sâu.
+
+\textit{Nhược điểm:} Thiếu tính kịch tính và thử thách ở giai đoạn sau của trò chơi; đồ họa 2D góc nhìn top-down truyền thống hạn chế không gian trải nghiệm nhập vai trực diện.
+
+\textbf{Orcs Must Die! (Thể loại Tower Defense dưới góc nhìn thứ ba):}
+
+\textit{Ưu điểm:} Trải nghiệm chiến đấu hành động kết hợp xây bẫy, phòng thủ căn cứ rất kịch tính; góc nhìn mang lại cảm giác bao quát trực quan khi các đợt quái vật tấn công. 
+
+\textit{Nhược điểm:} Trò chơi thuần tính chất phòng thủ theo từng đợt, hoàn toàn thiếu đi yếu tố xây dựng hậu phương, quản lý tài nguyên bền vững hoặc sản xuất để duy trì căn cứ.
+
+\textbf{The Forest (Thể loại Survival góc nhìn thứ nhất):}
+
+\textit{Ưu điểm:} Cơ chế sinh tồn (đói, khát, máu) chân thực; trải nghiệm góc nhìn thứ nhất mang lại cảm giác hồi hộp, chân thực tối đa khi đối đầu với hiểm họa ban đêm. 
+
+\textit{Nhược điểm:} Cơ chế chế tạo và xây dựng nặng tính thủ công, thiếu tính tự động hóa và không có các vòng lặp kinh tế tuần hoàn rõ rệt như dòng game mô phỏng.
+
+\subsection{Bảng so sánh và đề xuất tính năng cải tiến}
+Dựa trên kết quả khảo sát, bảng dưới đây tổng hợp sự khác biệt và định vị giải pháp cải tiến của dự án \textbf{Stranded Farm}:
+
+\begin{table}[htbp]
+\fontsize{10}{12}\selectfont
+\centering
+\caption{Bảng so sánh các sản phẩm hiện trạng và Stranded Farm}
+\label{tab:so_sanh_hien_trang}
+\begin{tabularx}{\textwidth}{|l|X|X|X|X|}
+\hline
+\textbf{Tiêu chí} & \textbf{Stardew Valley} & \textbf{Orcs Must Die!} & \textbf{The Forest} & \textbf{Stranded Farm} \\ \hline
+\textbf{Góc nhìn} & 2D Top-down & 3D Third-person & 3D First-person & 3D First-person \\ \hline
+\textbf{Vòng lặp Gameplay} & Trồng trọt $\rightarrow$ Giao dịch & Xây bẫy $\rightarrow$ Chống quái & Tìm nhu yếu phẩm $\rightarrow$ Trốn quái & Trồng trọt $\rightarrow$ Năng lượng $\rightarrow$ Phòng thủ $\rightarrow$ Giao dịch \\ \hline
+\textbf{Quản lý Năng lượng} & Không hỗ trợ & Không hỗ trợ & Không hỗ trợ & Có (Lò phản ứng sinh học, tinh thể) \\ \hline
+\textbf{Mục tiêu cốt lõi} & Phát triển nông trại tự do & Bảo vệ cổng thành & Tìm kiếm cứu hộ & Sửa tàu rời hành tinh \\ \hline
+\end{tabularx}
+\end{table}
+
+\textbf{Stranded Farm} kế thừa góc nhìn thứ nhất đầy kịch tính của dòng game sinh tồn, kết hợp vòng lặp kinh tế thư giãn của game nông trại, nhưng tạo ra điểm đột phá bằng \textbf{Hệ thống Quản lý Năng lượng}. Nông sản không chỉ để ăn, mà trở thành nhiên liệu nạp vào lò phản ứng để phát điện, cung cấp năng lượng cho các trụ phòng thủ bắn quái vật vào ban đêm.
+\section{Tổng quan chức năng}
+\label{section:2.2}
+\subsection{Biểu đồ use case tổng quát}
+\label{subsection:2.2.1}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.6\textwidth]{Hinhve/User Case/MainUC.png}
+    \caption{Biểu đồ use case tổng quát của trò chơi Stranded Farm}
+    \label{fig:main_uc}
+\end{figure}
+
+Biểu đồ use case tổng quan Stranded Farm mô tả tám tương tác cốt lõi của Player. Manage Resources \& Survive kiểm soát sinh tồn và kho đồ. Traveling di chuyển giúp di chuyển giữa các khu vực. Farming xử lý gieo trồng và thu hoạch nông sản. Manage Power System quản lý hệ thống năng lượng. Craft Items hỗ trợ chế tạo công cụ, công trình từ tài nguyên thô. Defend Farm kích hoạt cơ chế chiến đấu bảo vệ nông trại. Manage Structures kiểm soát việc xây dựng, xoay hướng và phá dỡ công trình. Trading xử lý giao dịch mua bán vật phẩm với thương nhân.
+
+\subsection{Biểu đồ use case phân rã chức năng sinh tồn và quản lý tài nguyên}
+\label{subsection:2.2.2}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.65\textwidth]{Hinhve/User Case/UCResourceNSurvive.png}
+    \caption{Biểu đồ use case phân rã phân chức năng sinh tồn và quản lý tài nguyên}
+    \label{fig:uc_resource}
+\end{figure}
+
+Chức năng sinh tồn và quản lý tài nguyên kiểm soát trạng thái sống còn của nhân vật. Trong đó, Inventory quản lý không gian lưu trữ và sắp xếp các công cụ thu thập được. Drag and drop item bổ trợ việc sắp xếp, phân loại các ô đồ vật trong túi đồ. Consume food item xử lý hành động ăn uống nhu yếu phẩm để phục hồi các chỉ số cơ thể. Respawn character hồi sinh người chơi trở lại điểm an toàn khi lượng máu cạn kiệt.
+
+\subsection{Biểu đồ use case phân rã chức năng trồng trọt}
+\label{subsection:2.2.3}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.65\textwidth]{Hinhve/User Case/UCFarm.png}
+    \caption{Biểu đồ use case phân rã phân chức năng trồng trọt}
+    \label{fig:uc_farm}
+\end{figure}
+
+Chức năng trồng trọt (Farming) quản lý chu kỳ sản xuất nông sản tại trang trại. Trong đó, Till Soil thực hiện việc cuốc đất, làm tơi xốp các ô đất hoang để chuẩn bị canh tác. Plant Seeds cho phép chọn lựa và gieo các loại hạt giống từ túi đồ xuống đất.Water Crops chịu trách nhiệm tưới tiêu. Cuối cùng Harvest Crops giúp thu hoạch nông sản đã chín.
+
+\subsection{Biểu đồ use case phân rã chức năng quản lý công trình}
+\label{subsection:2.2.4}
+
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.65\textwidth]{Hinhve/User Case/UCBuilding.png}
+    \caption{Biểu đồ use case phân rã phân chức năng quản lý công trình}
+    \label{fig:uc_building}
+\end{figure}
+
+Chức năng quản lý kiến trúc (Manage Structures) điều phối việc xây dựng hạ tầng. Trong đó, Build Structures xử lý việc tiêu hao tài nguyên để hiện thực hóa các bản vẽ công trình trên thực địa. Rotate Structures giúp xoay hướng các vật thể tự do trước khi đặt xuống để tối ưu hóa không gian. Demolish Structures cho phép phá hủy các công trình cũ nhằm giải phóng mặt bằng và thu hồi nguyên liệu.
+
+\subsection{Biểu đồ use case phân rã chức năng giao dịch}
+\label{subsection:2.2.5}
+
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.65\textwidth]{Hinhve/User Case/UCTrading.png}
+    \caption{Biểu đồ use case phân rã phân chức năng Giao dịch}
+    \label{fig:uc_trading}
+\end{figure}
+
+Đối với chức năng Giao dịch, Sell Crops cho phép người chơi xuất bán các loại nông sản thu hoạch được để tích lũy tinh thể. Buy Items xử lý việc người chơi dùng tinh thể để mua lại các trang thiết bị hoặc các nhu yếu phẩm cần thiết cho quá trình sinh tồn.
+
+\section{Đặc tả chức năng}
+\label{section:2.3}
+
+\subsection{Đặc tả use case chức năng sinh tồn và quản lý tài nguyên}
+\label{subsection:2.3.1}
+\textbf{Tên use case:} Manage Resources \& Survive (Quản lý sinh tồn và tài nguyên).
+
+\textbf{Tiền điều kiện:} Người chơi đang trong trận game và tham gia vào vòng lặp sinh tồn cốt lõi.
+
+\textbf{Hậu điều kiện:} Trạng thái sinh tồn bao gồm chỉ số máu, độ đói cùng số lượng tài nguyên trong hòm đồ của người chơi được cập nhật chính xác theo thời gian thực.
+
+\textbf{Luồng sự kiện chính:}
+\begin{enumerate}
+    \item Hệ thống liên tục cập nhật và giảm dần thanh chỉ số Đói của người chơi theo thời gian.
+    \item Người chơi thực hiện mở giao diện túi đồ  để kiểm tra các vật phẩm cũng như tài nguyên hiện có.
+    \item Người chơi lựa chọn một loại nhu yếu phẩm phù hợp từ nguồn nông sản và thực hiện hành động tiêu thụ.
+    \item Hệ thống tính toán chỉ số dinh dưỡng cụ thể của vật phẩm, tiến hành tăng lại thanh Đói tương ứng và khấu trừ vật phẩm đó khỏi kho đồ.
+\end{enumerate}
+
+\textbf{Luồng sự kiện phát sinh:} Trong trường hợp thanh Đói giảm về mức 0, hệ thống bắt đầu trừ dần chỉ số Máu của nhân vật. Nếu chỉ số Máu cạn kiệt hoàn toàn, nhân vật sẽ chết . Lúc này, hệ thống kích hoạt cơ chế cho phép người chơi chọn hồi sinh tại điểm an toàn ban đầu, đồng thời thiết lập lại một số hình phạt rơi đồ .
+
+\subsection{Đặc tả use case chức năng trồng trọt}
+\label{subsection:2.3.2}
+\textbf{Tên use case:} Farming (Trồng trọt).
+
+\textbf{Tiền điều kiện:} Người chơi đang ở khu vực bản đồ chính của Nông trại vào ban ngày và có sẵn công cụ hoặc hạt giống trong túi đồ.
+
+\textbf{Hậu điều kiện:} Ô đất canh tác thay đổi trạng thái tương ứng và nông sản được thu hoạch thành công vào kho đồ của người chơi.
+
+\textbf{Luồng sự kiện chính:}
+\begin{enumerate}
+    \item Người chơi sử dụng công cụ cuốc đất để làm tơi xốp các ô đất hoang (Till Soil).
+    \item Người chơi mở danh sách hạt giống cá nhân, chọn loại hạt mong muốn và gieo xuống ô đất đã được cuốc (Plant Seeds).
+    \item Người chơi thực hiện tưới nước (Water Crops) nhằm bắt đầu tiến trình phát triển liên tục của cây trồng.
+    \item Sau khi cây trải qua đủ thời gian chín được cấu hình sẵn qua \texttt{ScriptableObject}, người chơi tiến hành thu hoạch (Harvest Crops) để nhận nông sản thô.
+\end{enumerate}
+
+\textbf{Luồng sự kiện phát sinh:} Nếu cây trồng bị quái vật phá hoại vào ban đêm, ô đất canh tác sẽ bị phá hủy hoàn toàn.
+
+\subsection{Đặc tả use case chức năng quản lý công trình}
+\label{subsection:2.3.3}
+\textbf{Tên use case:} Manage Structures (Quản lý công trình).
+
+\textbf{Tiền điều kiện:} Người chơi sở hữu đủ số lượng tài nguyên cần thiết trong hòm đồ.
+
+\textbf{Hậu điều kiện:} Các công trình phòng thủ hoặc lò phản ứng được xây dựng, xoay hướng hoặc phá dỡ thành công trên bản đồ trang trại.
+
+\textbf{Luồng sự kiện chính:}
+\begin{enumerate}
+    \item Người chơi cầm trên tay công trình dạng item
+    \item Hệ thống hiển thị mô hình xem trước (Preview) trực quan của công trình ngay tại vị trí con trỏ chuột của người chơi.
+    \item Người chơi nhấn phím chức năng được chỉ định để xoay hướng công trình (Rotate Structures) nhằm tối ưu hóa không gian và góc bắn phòng thủ.
+    \item Người chơi xác nhận đặt công trình, hệ thống tự động khấu trừ tài nguyên trong kho đồ và khởi tạo (\texttt{Instantiate}) Prefab tương ứng lên bản đồ.
+\end{enumerate}
+
+\textbf{Luồng sự kiện phát sinh:} Khi vị trí đặt công trình được xác định là không hợp lệ, hệ thống sẽ hiển thị Preview màu đỏ để báo lỗi và chặn hành động đặt cho đến khi lỗi được khắc phục. Đối với trường hợp phá dỡ công trình (Demolish), người chơi chọn công trình cũ để hủy bỏ, hệ thống xóa đối tượng khỏi bản đồ và hoàn lại tài nguyên.
+
+\subsection{Đặc tả use case chức năng giao dịch}
+\label{subsection:2.3.4}
+\textbf{Tên use case:} Trading (Giao dịch).
+
+\textbf{Tiền điều kiện:} Người chơi di chuyển đến các ngôi làng phụ cận thành công và thực hiện tương tác trực tiếp với NPC Thương nhân.
+
+\textbf{Hậu điều kiện:} Số lượng vật phẩm trong kho đồ của người chơi thay đổi chính xác theo kết quả giao dịch.
+
+\textbf{Luồng sự kiện chính:}
+\begin{enumerate}
+    \item Người chơi tiếp cận vị trí của NPC Thương nhân và kích hoạt giao diện Giao dịch.
+    \item Trong quy trình bán nông sản, người chơi chọn số lượng nông sản thu hoạch được để bán và hệ thống sẽ cộng số lượng Tinh thể tương ứng vào kho đồ.
+    \item Trong quy trình mua vật phẩm , người chơi sử dụng Tinh thể tích lũy để chọn mua nguyên liệu cao cấp hoặc linh kiện sửa tàu.
+    \item Hệ thống kiểm tra điều kiện, thực hiện giao dịch chính thức và cập nhật lại toàn bộ dữ liệu trạng thái hòm đồ.
+\end{enumerate}
+
+\textbf{Luồng sự kiện phát sinh:} Nếu người chơi không có đủ số lượng Tinh thể khi thực hiện mua hoặc không còn đủ ô trống trong túi đồ, hệ thống sẽ đưa ra thông báo cảnh báo lỗi hệ thống cụ thể và lập tức hủy bỏ tiến trình giao dịch hiện tại.
+
+\section{Yêu cầu phi chức năng}
+\label{section:2.4}
+
+\textbf{Hiệu năng:} Trò chơi chạy mượt mà trên các cấu hình máy tính văn phòng phổ thông (đồ họa tích hợp) nhờ việc tối ưu hóa mô hình Low-poly 3D. Thời gian tải cảnh giữa nông trại và các ngôi làng không quá 5 giây.
+
+\textbf{Tính dễ sử dụng:} Giao diện người dùng  hiển thị rõ ràng góc nhìn thứ nhất; các thanh chỉ số sinh tồn (đói, máu) và trạng thái lưới điện phải trực quan, dễ quan sát trong điều kiện thiếu sáng ban đêm. Các phím điều khiển tuân thủ chuẩn chung của dòng game bắn súng/sinh tồn (WASD di chuyển, chuột để tương tác).
+
+\textbf{Tính dễ bảo trì và mở rộng:} Mã nguồn hệ thống được tổ chức theo kiến trúc hướng sự kiện và mô-đun hóa hoàn toàn. Việc thêm một loại cây trồng mới hoặc một loại quái vật mới chỉ yêu cầu cấu hình qua ScriptableObject trong Unity mà không cần can thiệp hay chỉnh sửa lại logic cốt lõi của Game Manager.
+
+\end{document}

@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4840eea7f96c84f48a3e8d90a088bb82, type: 3}
+  m_Name: EngineControlCore
+  m_EditorClassIdentifier: Assembly-CSharp::RecipeSO
+  resultItem: {fileID: 11400000, guid: e200000000000000000000000000000a, type: 2}
+  requiredMaterials:
+  - item: {fileID: 11400000, guid: e2000000000000000000000000000006, type: 2}
+    amount: 1
+  - item: {fileID: 11400000, guid: e2000000000000000000000000000008, type: 2}
+    amount: 1
+  - item: {fileID: 11400000, guid: a5a564aadc4638f40850bbbc10cb2016, type: 2}
+    amount: 1

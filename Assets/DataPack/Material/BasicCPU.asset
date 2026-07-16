@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 51f3433b374801146ac2ffe3d57e1724, type: 3}
+  m_Name: BasicCPU
+  m_EditorClassIdentifier: Assembly-CSharp::InventoryItem
+  icon: {fileID: 21300000, guid: 422f057549315f643a2ad3df8eb0f6d0, type: 3}
+  itemPrefab: {fileID: 8648538727281064063, guid: 4c24eaadd447f4e459e624bab318f223, type: 3}
+  type: 2
+  itemName: Basic CPU
+  itemDescription: A basic processor that can be upgraded for advanced control systems.
+  maxItemsCount: 64

@@ -1,0 +1,76 @@
+This is BibTeX, Version 0.99e
+Capacity: max_strings=200000, hash_size=200000, hash_prime=170003
+The top-level auxiliary file: DoAn_rebuilt_latest.aux
+Reallocating 'name_of_file' (item size: 1) to 9 items.
+The style file: biblatex.bst
+Reallocating 'name_of_file' (item size: 1) to 24 items.
+Reallocating 'name_of_file' (item size: 1) to 29 items.
+Reallocating 'glb_str_end' (item size: 4) to 20 items.
+Reallocating 'glb_str_ptr' (item size: 4) to 20 items.
+Reallocating 'global_strs' (item size: 1) to 4000000 items.
+Reallocating 'singl_function' (item size: 4) to 100 items.
+Reallocating 'singl_function' (item size: 4) to 100 items.
+Reallocating 'singl_function' (item size: 4) to 100 items.
+Reallocating 'wiz_functions' (item size: 4) to 6000 items.
+Reallocating 'singl_function' (item size: 4) to 100 items.
+Reallocating 'singl_function' (item size: 4) to 100 items.
+Reallocating 'singl_function' (item size: 4) to 100 items.
+Reallocating 'singl_function' (item size: 4) to 100 items.
+Reallocating 'singl_function' (item size: 4) to 100 items.
+Reallocating 'singl_function' (item size: 4) to 100 items.
+Reallocating 'singl_function' (item size: 4) to 100 items.
+Reallocating 'singl_function' (item size: 4) to 100 items.
+Database file #1: DoAn_rebuilt_latest-blx.bib
+Database file #2: Danh_sach_tai_lieu_tham_khao.bib
+Warning--I didn't find a database entry for "hovy1993automated"
+Warning--I didn't find a database entry for "peterson2007computer"
+Warning--I didn't find a database entry for "NguyenThucHai"
+Warning--I didn't find a database entry for "poesio2001discourse"
+Warning--I didn't find a database entry for "knott1996data"
+Warning--I didn't find a database entry for "BernersTim"
+Warning--I didn't find a database entry for "LectureA"
+Biblatex version: 3.21
+Reallocating 'wiz_functions' (item size: 4) to 9000 items.
+Reallocating 'singl_function' (item size: 4) to 100 items.
+You've used 3 entries,
+            6402 wiz_defined-function locations,
+            1224 strings with 9429 characters,
+and the built_in function-call counts, 12483 in all, are:
+= -- 618
+> -- 752
+< -- 65
++ -- 715
+- -- 544
+* -- 563
+:= -- 1681
+add.period$ -- 0
+call.type$ -- 3
+change.case$ -- 14
+chr.to.int$ -- 90
+cite$ -- 4
+duplicate$ -- 1123
+empty$ -- 991
+format.name$ -- 88
+if$ -- 2201
+int.to.chr$ -- 0
+int.to.str$ -- 4
+missing$ -- 0
+newline$ -- 66
+num.names$ -- 76
+pop$ -- 713
+preamble$ -- 1
+purify$ -- 20
+quote$ -- 0
+skip$ -- 412
+stack$ -- 0
+substring$ -- 1041
+swap$ -- 265
+text.length$ -- 76
+text.prefix$ -- 0
+top$ -- 1
+type$ -- 90
+warning$ -- 0
+while$ -- 202
+width$ -- 0
+write$ -- 64
+(There were 7 warnings)

@@ -1,0 +1,30 @@
+\documentclass[../DoAn.tex]{subfiles}
+\begin{document}
+
+\section{Kết luận}
+
+Sau quá trình nghiên cứu, phân tích và xây dựng, đồ án đã hoàn thành mục tiêu phát triển một prototype trò chơi 3D góc nhìn thứ nhất mang tên \textbf{Stranded Farm}. Sản phẩm được xây dựng trên nền tảng Unity, sử dụng ngôn ngữ lập trình C\# và tập trung vào việc kết hợp ba nhóm cơ chế chính: mô phỏng nông trại, quản lý sinh tồn và phòng thủ căn cứ. Thay vì phát triển từng chức năng rời rạc, đồ án hướng đến việc tạo ra một vòng lặp gameplay thống nhất, trong đó hoạt động trồng trọt tạo ra tài nguyên, tài nguyên được dùng để duy trì sinh tồn, giao dịch, chế tạo và cung cấp năng lượng cho hệ thống phòng thủ ban đêm.
+
+Về mặt chức năng, prototype đã hiện thực được các hệ thống cốt lõi như điều khiển nhân vật, trồng trọt, thu hoạch, quản lý túi đồ, chế tạo vật phẩm, rương chứa đồ, giao dịch với NPC, di chuyển bằng rover, quản lý năng lượng, xây dựng công trình phòng thủ, quái vật tấn công ban đêm và lưu/tải dữ liệu trò chơi. Các chức năng này cho phép người chơi trải nghiệm được chu trình cơ bản của trò chơi: chuẩn bị tài nguyên vào ban ngày, bố trí và duy trì hệ thống phòng thủ, sau đó đối mặt với các đợt tấn công vào ban đêm.
+
+Về mặt kỹ thuật, đồ án đã tổ chức mã nguồn theo hướng mô-đun, tách các hệ thống gameplay thành những nhóm chức năng riêng như Player System, Farming System, Inventory \& Crafting System, Trading System, Power System, Defense System, UI System và Save/Load System. Cách tổ chức này giúp giảm sự phụ thuộc trực tiếp giữa các thành phần, thuận tiện hơn cho việc kiểm thử, chỉnh sửa và mở rộng trong tương lai. Hệ thống lưu trữ sử dụng định dạng JSON để ghi lại trạng thái người chơi, túi đồ và thế giới, phù hợp với phạm vi của một prototype chạy cục bộ trên PC.
+
+So với các sản phẩm trò chơi nông trại hoặc sinh tồn thông thường, \textbf{Stranded Farm} không chỉ tập trung vào một cơ chế đơn lẻ mà thử nghiệm sự kết hợp giữa sản xuất tài nguyên và bảo vệ căn cứ. Điểm nổi bật của đồ án là việc sử dụng hệ thống năng lượng như cầu nối giữa hoạt động nông trại và hệ thống phòng thủ. Điều này giúp các quyết định của người chơi có ý nghĩa rõ ràng hơn: nông sản không chỉ là thức ăn hoặc vật phẩm giao dịch, mà còn có thể trở thành nguồn lực vận hành căn cứ.
+
+Bên cạnh những kết quả đạt được, đồ án vẫn còn một số hạn chế. Nội dung gameplay mới dừng ở mức prototype, số lượng cây trồng, công trình, quái vật và khu vực khám phá còn hạn chế. Trí tuệ nhân tạo của quái vật mới tập trung vào hành vi di chuyển và tấn công cơ bản, chưa có nhiều kiểu chiến thuật khác nhau. Hệ thống cân bằng độ khó, giao diện thiết lập, âm thanh, hiệu ứng và cốt truyện vẫn có thể được hoàn thiện thêm để nâng cao trải nghiệm người chơi. Tuy vậy, kết quả hiện tại đã chứng minh được tính khả thi của hướng tiếp cận và tạo nền tảng cho các bước phát triển tiếp theo.
+
+\section{Hướng phát triển}
+
+Trong tương lai, hướng phát triển quan trọng nhất của \textbf{Stranded Farm} là mở rộng trò chơi sang chế độ \textbf{multiplayer}. Với đặc điểm gameplay gồm trồng trọt, xây dựng, phòng thủ và quản lý tài nguyên, trò chơi có nhiều tiềm năng để phát triển thành trải nghiệm hợp tác nhiều người chơi. Khi đó, mỗi người chơi có thể đảm nhận một vai trò khác nhau như chăm sóc nông trại, thu thập tài nguyên, chế tạo vật phẩm, điều khiển rover hoặc bảo vệ căn cứ vào ban đêm. Cách tiếp cận này không chỉ làm tăng tính tương tác mà còn giúp vòng lặp gameplay trở nên phong phú hơn so với chế độ chơi đơn.
+
+Để triển khai multiplayer, hệ thống hiện tại cần được điều chỉnh theo hướng đồng bộ dữ liệu qua mạng. Các trạng thái quan trọng như vị trí người chơi, trạng thái cây trồng, vật phẩm trong kho, năng lượng căn cứ, công trình phòng thủ và hành vi quái vật cần được quản lý thống nhất giữa máy chủ và các máy khách. Ngoài ra, hệ thống lưu/tải dữ liệu cũng cần được mở rộng để hỗ trợ phiên chơi chung, tránh xung đột khi nhiều người cùng thay đổi trạng thái thế giới. Đây là hướng phát triển có độ phức tạp cao nhưng phù hợp với kiến trúc mô-đun hiện tại của đồ án.
+
+Bên cạnh multiplayer, trò chơi có thể được mở rộng thêm về nội dung. Số lượng cây trồng, công trình, công thức chế tạo, vật phẩm giao dịch và loại quái vật có thể được bổ sung để tăng chiều sâu chiến thuật. Các khu vực khám phá mới cũng có thể được thiết kế nhằm khai thác tốt hơn hệ thống rover, giúp người chơi không chỉ quanh quẩn ở căn cứ mà còn có động lực tìm kiếm tài nguyên, NPC hoặc nhiệm vụ phụ.
+
+Một hướng phát triển khác là cải thiện trí tuệ nhân tạo và cân bằng độ khó. Quái vật có thể được chia thành nhiều loại với hành vi khác nhau như tấn công công trình, ưu tiên phá cây trồng, đi theo bầy hoặc né tránh vùng bắn của trụ phòng thủ. Độ khó của các đợt tấn công cũng có thể tăng dần dựa trên số ngày sinh tồn, quy mô nông trại hoặc mức nâng cấp căn cứ. Điều này sẽ giúp người chơi luôn phải điều chỉnh chiến lược thay vì lặp lại một cách phòng thủ cố định.
+
+Ngoài ra, sản phẩm có thể tiếp tục hoàn thiện về trải nghiệm người dùng thông qua việc bổ sung hệ thống hướng dẫn ban đầu, màn hình thiết lập âm thanh và đồ họa, hiệu ứng hình ảnh, âm thanh môi trường, nhạc nền và phản hồi khi tương tác. Các yếu tố này tuy không thay đổi trực tiếp logic gameplay nhưng có vai trò quan trọng trong việc tạo cảm giác hoàn chỉnh và tăng mức độ nhập vai cho người chơi.
+
+Nhìn chung, từ nền tảng prototype đã xây dựng, \textbf{Stranded Farm} có thể tiếp tục phát triển theo hướng trở thành một trò chơi sinh tồn nông trại kết hợp phòng thủ căn cứ hoàn chỉnh hơn. Trong đó, chế độ multiplayer là hướng mở rộng đáng chú ý nhất vì phù hợp với bản chất phối hợp tài nguyên, xây dựng và phòng thủ của trò chơi.
+
+\end{document}

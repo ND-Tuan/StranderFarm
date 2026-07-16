@@ -1,0 +1,257 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: InventoryItem
+  m_EditorClassIdentifier: Unity.Addressables.Editor::UnityEditor.AddressableAssets.Settings.AddressableAssetGroup
+  m_GroupName: InventoryItem
+  m_GUID: 148a17c72f156314b9c5f2943cef6b60
+  m_SerializeEntries:
+  - m_GUID: 06bf2bd21ee96d34c8177fd59ac0631b
+    m_Address: Assets/DataPack/Tools/RocketLaucher.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - item
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 097a7e1ee119308468a7b61bc7f58bee
+    m_Address: Assets/DataPack/Material/Drone.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - item
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1c41dcd615547e1459908372b330d53a
+    m_Address: Assets/DataPack/Item/Corn.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - item
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 28eb93deb7b53204caad5f1a2c4ae412
+    m_Address: Assets/DataPack/Material/Titanium.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - item
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 32c9bcf72072c9542b3b1ba4a3ef0b84
+    m_Address: Assets/DataPack/Item/Tomato.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - item
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 37e4415c6cf8412d93fb99f05df07962
+    m_Address: Assets/DataPack/Material/PowerRegulator.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - item
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3c49be8929080b843861ae04027b351b
+    m_Address: Assets/DataPack/Material/Copper.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - item
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3fa063492f68dae428f420a358177319
+    m_Address: Assets/DataPack/Tools/Gatling.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - item
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 441aaf5e827a38340b67c85b15dad8b0
+    m_Address: Assets/DataPack/Tools/Hoe.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - item
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 47084aa65d787a243b78bfb2cdfb2a3c
+    m_Address: Assets/DataPack/Tools/Pump.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - item
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 51f59bcbdf9cc744d9c85bc7acf9ed17
+    m_Address: Assets/DataPack/Tools/Note.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - item
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5fc17d9bade64f319702640c8f598f0e
+    m_Address: Assets/DataPack/Material/CopperWire.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - item
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 65e7e846cc49a634abb9239c0105b68c
+    m_Address: Assets/DataPack/Tools/CraftingStation.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - item
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7625c9bd7a6abef4aa0058edbb5a7b3d
+    m_Address: Assets/DataPack/Tools/Havester.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - item
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 872271271753a484eb4cd33811bcf13e
+    m_Address: Assets/DataPack/Tools/Bioreactor.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - item
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 95a77e7e9a5b40f4b400d36ce5a81ad7
+    m_Address: Assets/DataPack/Material/RadarProcessor.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - item
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a5a564aadc4638f40850bbbc10cb2016
+    m_Address: Assets/DataPack/Material/AdvanceCPU.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - item
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a9d6a329f71b7864b8ad23023de5ea9a
+    m_Address: Assets/DataPack/Material/Battery.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - item
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b181b760891482a43884b330298a78e4
+    m_Address: Assets/DataPack/Tools/Lamp.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - item
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b268c42e8e27a1d43815a68f7cd89c13
+    m_Address: Assets/DataPack/Item/Potato.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - item
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b4abdf36bbb66924d836190d3792ad1f
+    m_Address: Assets/DataPack/Material/Iron.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - item
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: bc709b1bfa0c3814fa32c90d903e54fa
+    m_Address: Assets/DataPack/Tools/Crystalreactor.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - item
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c30d91cc320e41cd971d16930552a8af
+    m_Address: Assets/DataPack/Material/SignalCoil.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - item
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d0f4f0d4ce489a84db4c421ac57ede24
+    m_Address: Assets/DataPack/Tools/Canon.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - item
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d2bed45cbf8edd3449f40cf07bbbf5f1
+    m_Address: Assets/DataPack/Material/Gold.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - item
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: da1d3d10a58a498458e6c4d6b8a27acf
+    m_Address: Assets/DataPack/Material/Fuse.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - item
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e17923cd1b60f8f48b92d41d77a876ca
+    m_Address: Assets/DataPack/Material/BasicCPU.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - item
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e1d81fdfbb2d5f64ab61ec300829f27f
+    m_Address: Assets/DataPack/Tools/Chest.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - item
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e2000000000000000000000000000001
+    m_Address: Assets/DataPack/Material/EngineRepairModule.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - item
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e2000000000000000000000000000003
+    m_Address: Assets/DataPack/Material/CryogenicCatalyst.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - item
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e2000000000000000000000000000004
+    m_Address: Assets/DataPack/Material/ReinforcedConductor.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - item
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e2000000000000000000000000000006
+    m_Address: Assets/DataPack/Material/ThermalControlMatrix.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - item
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e2000000000000000000000000000008
+    m_Address: Assets/DataPack/Material/NavigationSyncCore.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - item
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e200000000000000000000000000000a
+    m_Address: Assets/DataPack/Material/EngineControlCore.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - item
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e200000000000000000000000000000c
+    m_Address: Assets/DataPack/Material/PlasmaIgnitionAssembly.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - item
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e403f1daa9a305d4cb3c7f6fdb4c7095
+    m_Address: Assets/DataPack/Material/Amethyst.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - item
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ef7fc66e930027441bcbb7d750b49162
+    m_Address: Assets/DataPack/Item/Carrot.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - item
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f2c49286e2c2ef445ba129cc26075dd1
+    m_Address: Assets/DataPack/Tools/Sprinkler.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - item
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f8549c161af648d580fd6100d7c6c3bf
+    m_Address: Assets/DataPack/Material/RadarUpgradeChip.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - item
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: 64cfca9904dfcd647adebf42ead0139c, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: c585c3980f94dcc4084707203605e4ca, type: 2}
+    - {fileID: 11400000, guid: cee326862e5d7a4478ff0b9bf8f4d84d, type: 2}

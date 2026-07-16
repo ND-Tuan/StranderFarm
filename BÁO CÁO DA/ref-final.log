@@ -1,0 +1,771 @@
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.5) (preloaded format=pdflatex.fmt)
+ restricted \write18 enabled.
+entering extended mode
+(DoAn.tex
+LaTeX2e <2026-06-01>
+L3 programming layer <2026-06-18>
+(C:\Program Files\MiKTeX\tex/latex/base\report.cls
+Document Class: report 2025/01/22 v1.4n Standard LaTeX document class
+(C:\Program Files\MiKTeX\tex/latex/base\size10.clo))
+(C:\Users\ndtua\AppData\Roaming\MiKTeX\tex/latex/koma-script\scrextend.sty
+(C:\Users\ndtua\AppData\Roaming\MiKTeX\tex/latex/koma-script\scrkbase.sty
+(C:\Users\ndtua\AppData\Roaming\MiKTeX\tex/latex/koma-script\scrbase.sty
+(C:\Users\ndtua\AppData\Roaming\MiKTeX\tex/latex/koma-script\scrlfile.sty
+(C:\Users\ndtua\AppData\Roaming\MiKTeX\tex/latex/koma-script\scrlfile-hook.sty
+(C:\Users\ndtua\AppData\Roaming\MiKTeX\tex/latex/koma-script\scrlogo.sty)))
+(C:\Program Files\MiKTeX\tex/latex/graphics\keyval.sty))))
+
+LaTeX Font Warning: Font shape `OT1/cmr/m/n' in size <13> not available
+(Font)              size <12> substituted on input line 3.
+
+(C:\Users\ndtua\AppData\Roaming\MiKTeX\tex/latex/vntex\vietnam.sty
+(C:\Program Files\MiKTeX\tex/latex/base\ifthen.sty)
+(C:\Program Files\MiKTeX\tex/latex/base\fontenc.sty
+(C:\Users\ndtua\AppData\Roaming\MiKTeX\tex/latex/vntex\t5enc.def
+(C:\Users\ndtua\AppData\Roaming\MiKTeX\tex/latex/vntex\t5enc.dfu))
+(C:\Users\ndtua\AppData\Roaming\MiKTeX\tex/latex/vntex\t5cmr.fd))
+(C:\Program Files\MiKTeX\tex/latex/base\inputenc.sty)
+(C:\Users\ndtua\AppData\Roaming\MiKTeX\tex/latex/vntex\vncaps.tex))
+(C:\Users\ndtua\AppData\Roaming\MiKTeX\tex/latex/geometry\geometry.sty
+(C:\Program Files\MiKTeX\tex/generic/iftex\ifvtex.sty
+(C:\Program Files\MiKTeX\tex/generic/iftex\iftex.sty))
+(C:\Users\ndtua\AppData\Roaming\MiKTeX\tex/latex/geometry\geometry.cfg))
+(C:\Program Files\MiKTeX\tex/latex/graphics\graphicx.sty
+(C:\Program Files\MiKTeX\tex/latex/graphics\graphics.sty
+(C:\Program Files\MiKTeX\tex/latex/graphics\trig.sty)
+(C:\Program Files\MiKTeX\tex/latex/graphics-cfg\graphics.cfg)
+(C:\Program Files\MiKTeX\tex/latex/graphics-def\pdftex.def)))
+(C:\Users\ndtua\AppData\Roaming\MiKTeX\tex/latex/fancybox\fancybox.sty
+Style option: `fancybox' v1.4 <2010/05/15> (tvz)
+) (C:\Program Files\MiKTeX\tex/latex/tools\indentfirst.sty)
+(C:\Users\ndtua\AppData\Roaming\MiKTeX\tex/latex/amscls\amsthm.sty)
+(C:\Program Files\MiKTeX\tex/latex/base\latexsym.sty)
+(C:\Program Files\MiKTeX\tex/latex/amsmath\amsmath.sty
+For additional information on amsmath, use the `?' option.
+(C:\Program Files\MiKTeX\tex/latex/amsmath\amstext.sty
+(C:\Program Files\MiKTeX\tex/latex/amsmath\amsgen.sty))
+(C:\Program Files\MiKTeX\tex/latex/amsmath\amsbsy.sty)
+(C:\Program Files\MiKTeX\tex/latex/amsmath\amsopn.sty))
+(C:\Program Files\MiKTeX\tex/latex/amsfonts\amssymb.sty
+(C:\Program Files\MiKTeX\tex/latex/amsfonts\amsfonts.sty))
+(C:\Users\ndtua\AppData\Roaming\MiKTeX\tex/latex/psnfss\times.sty)
+(C:\Program Files\MiKTeX\tex/latex/tools\array.sty)
+(C:\Users\ndtua\AppData\Roaming\MiKTeX\tex/latex/enumitem\enumitem.sty)
+(C:\Users\ndtua\AppData\Roaming\MiKTeX\tex/latex/subfiles\subfiles.sty
+(C:\Users\ndtua\AppData\Roaming\MiKTeX\tex/latex/import\import.sty))
+(C:\Users\ndtua\AppData\Roaming\MiKTeX\tex/latex/titlesec\titlesec.sty)
+(C:\Users\ndtua\AppData\Roaming\MiKTeX\tex/latex/titlesec\titletoc.sty)
+(C:\Users\ndtua\AppData\Roaming\MiKTeX\tex/latex/chngcntr\chngcntr.sty)
+(C:\Users\ndtua\AppData\Roaming\MiKTeX\tex/latex/pdflscape\pdflscape.sty
+(C:\Users\ndtua\AppData\Roaming\MiKTeX\tex/latex/pdflscape\pdflscape-nometadata
+.sty (C:\Program Files\MiKTeX\tex/latex/graphics\lscape.sty)))
+(C:\Program Files\MiKTeX\tex/latex/tools\afterpage.sty)
+(C:\Users\ndtua\AppData\Roaming\MiKTeX\tex/latex/algorithm2e\algorithm2e.sty
+(C:\Users\ndtua\AppData\Roaming\MiKTeX\tex/latex/ifoddpage\ifoddpage.sty)
+(C:\Program Files\MiKTeX\tex/latex/tools\xspace.sty)
+(C:\Users\ndtua\AppData\Roaming\MiKTeX\tex/latex/relsize\relsize.sty))
+(C:\Users\ndtua\AppData\Roaming\MiKTeX\tex/latex/capt-of\capt-of.sty)
+(C:\Users\ndtua\AppData\Roaming\MiKTeX\tex/latex/multirow\multirow.sty)
+(C:\Users\ndtua\AppData\Roaming\MiKTeX\tex/latex/fancyhdr\fancyhdr.sty)
+(C:\Users\ndtua\AppData\Roaming\MiKTeX\tex/latex/appendix\appendix.sty)
+(C:\Users\ndtua\AppData\Roaming\MiKTeX\tex/latex/caption\caption.sty
+(C:\Users\ndtua\AppData\Roaming\MiKTeX\tex/latex/caption\caption3.sty))
+(C:\Program Files\MiKTeX\tex/latex/listings\listings.sty
+(C:\Program Files\MiKTeX\tex/latex/listings\lstpatch.sty)
+(C:\Program Files\MiKTeX\tex/latex/listings\lstmisc.sty)
+(C:\Program Files\MiKTeX\tex/latex/listings\listings.cfg))
+(C:\Users\ndtua\AppData\Roaming\MiKTeX\tex/latex/float\float.sty)
+(C:\Users\ndtua\AppData\Roaming\MiKTeX\tex/latex/caption\subcaption.sty)
+(C:\Users\ndtua\AppData\Roaming\MiKTeX\tex/latex/xurl\xurl.sty
+(C:\Program Files\MiKTeX\tex/latex/url\url.sty))
+(C:\Users\ndtua\AppData\Roaming\MiKTeX\tex/latex/glossaries/base\glossaries.sty
+(C:\Program Files\MiKTeX\tex/latex/xkeyval\xkeyval.sty
+(C:\Program Files\MiKTeX\tex/generic/xkeyval\xkeyval.tex
+(C:\Program Files\MiKTeX\tex/generic/xkeyval\xkvutils.tex)))
+(C:\Users\ndtua\AppData\Roaming\MiKTeX\tex/latex/mfirstuc\mfirstuc.sty
+(C:\Program Files\MiKTeX\tex/latex/etoolbox\etoolbox.sty))
+(C:\Users\ndtua\AppData\Roaming\MiKTeX\tex/latex/xfor\xfor.sty)
+(C:\Users\ndtua\AppData\Roaming\MiKTeX\tex/latex/datatool\datatool-base.sty
+(C:\Users\ndtua\AppData\Roaming\MiKTeX\tex/latex/tracklang\tracklang.sty
+(C:\Users\ndtua\AppData\Roaming\MiKTeX\tex/generic/tracklang\tracklang.tex))
+(C:\Users\ndtua\AppData\Roaming\MiKTeX\tex/latex/datatool\datatool-l3fp.def)
+(C:\Users\ndtua\AppData\Roaming\MiKTeX\tex/latex/datatool\datatool-utf8.ldf))
+(C:\Users\ndtua\AppData\Roaming\MiKTeX\tex/latex/glossaries/styles\glossary-hyp
+ernav.sty)
+(C:\Users\ndtua\AppData\Roaming\MiKTeX\tex/latex/glossaries/styles\glossary-lis
+t.sty)
+(C:\Users\ndtua\AppData\Roaming\MiKTeX\tex/latex/glossaries/styles\glossary-lon
+g.sty (C:\Program Files\MiKTeX\tex/latex/tools\longtable.sty))
+(C:\Users\ndtua\AppData\Roaming\MiKTeX\tex/latex/glossaries/styles\glossary-sup
+er.sty
+(C:\Users\ndtua\AppData\Roaming\MiKTeX\tex/latex/supertabular\supertabular.sty)
+)
+(C:\Users\ndtua\AppData\Roaming\MiKTeX\tex/latex/glossaries/styles\glossary-tre
+e.sty))
+(C:\Users\ndtua\AppData\Roaming\MiKTeX\tex/latex/glossaries/styles\glossary-sup
+erragged.sty)
+(C:\Users\ndtua\AppData\Roaming\MiKTeX\tex/latex/setspace\setspace.sty)
+(C:\Users\ndtua\AppData\Roaming\MiKTeX\tex/latex/parskip\parskip.sty
+(C:\Users\ndtua\AppData\Roaming\MiKTeX\tex/latex/kvoptions\kvoptions.sty
+(C:\Users\ndtua\AppData\Roaming\MiKTeX\tex/generic/ltxcmds\ltxcmds.sty)
+(C:\Users\ndtua\AppData\Roaming\MiKTeX\tex/latex/kvsetkeys\kvsetkeys.sty)))
+(C:\Users\ndtua\AppData\Roaming\MiKTeX\tex/latex/koma-script\tocbasic.sty)
+(C:\Program Files\MiKTeX\tex/latex/blindtext\blindtext.sty)
+(C:\Program Files\MiKTeX\tex/latex/tools\tabularx.sty)
+(C:\Users\ndtua\AppData\Roaming\MiKTeX\tex/latex/outlines\outlines.sty)
+(C:\Program Files\MiKTeX\tex/latex/biblatex\biblatex.sty
+(C:\Program Files\MiKTeX\tex/generic/pdftexcmds\pdftexcmds.sty
+(C:\Users\ndtua\AppData\Roaming\MiKTeX\tex/generic/infwarerr\infwarerr.sty))
+(C:\Users\ndtua\AppData\Roaming\MiKTeX\tex/latex/logreq\logreq.sty
+(C:\Users\ndtua\AppData\Roaming\MiKTeX\tex/latex/logreq\logreq.def))
+(C:\Program Files\MiKTeX\tex/latex/biblatex\blx-dm.def)
+(C:\Program Files\MiKTeX\tex/latex/biblatex\blx-compat.def)
+(C:\Program Files\MiKTeX\tex/latex/biblatex\blx-bibtex.def
+
+Package biblatex Warning: Using fall-back bibtex backend:
+(biblatex)                functionality may be reduced/unavailable.
+
+) (C:\Program Files\MiKTeX\tex/latex/biblatex\biblatex.def)
+(C:\Users\ndtua\AppData\Roaming\MiKTeX\tex/latex/biblatex-ieee\ieee.bbx
+(C:\Program Files\MiKTeX\tex/latex/biblatex/bbx\numeric-comp.bbx
+(C:\Program Files\MiKTeX\tex/latex/biblatex/bbx\numeric.bbx
+(C:\Program Files\MiKTeX\tex/latex/biblatex/bbx\standard.bbx))))
+(C:\Users\ndtua\AppData\Roaming\MiKTeX\tex/latex/biblatex-ieee\ieee.cbx
+(C:\Program Files\MiKTeX\tex/latex/biblatex/cbx\numeric-verb.cbx))
+(C:\Program Files\MiKTeX\tex/latex/biblatex\biblatex.cfg)
+(C:\Program Files\MiKTeX\tex/latex/l3kernel\expl3.sty
+(C:\Program Files\MiKTeX\tex/latex/l3backend\l3backend-pdftex.def))
+(C:\Program Files\MiKTeX\tex/latex/biblatex\blx-case-expl3.sty
+(C:\Program Files\MiKTeX\tex/latex/l3packages/xparse\xparse.sty)))
+
+LaTeX Warning: \include should only be used after \begin{document} on input lin
+e 64.
+
+No file lstlisting.
+(C:\Program Files\MiKTeX\tex/latex/hyperref\hyperref.sty
+(C:\Users\ndtua\AppData\Roaming\MiKTeX\tex/generic/kvdefinekeys\kvdefinekeys.st
+y) (C:\Users\ndtua\AppData\Roaming\MiKTeX\tex/generic/pdfescape\pdfescape.sty)
+(C:\Users\ndtua\AppData\Roaming\MiKTeX\tex/latex/hycolor\hycolor.sty)
+(C:\Program Files\MiKTeX\tex/latex/hyperref\nameref.sty
+(C:\Users\ndtua\AppData\Roaming\MiKTeX\tex/latex/refcount\refcount.sty)
+(C:\Users\ndtua\AppData\Roaming\MiKTeX\tex/generic/gettitlestring\gettitlestrin
+g.sty))
+(C:\Users\ndtua\AppData\Roaming\MiKTeX\tex/generic/stringenc\stringenc.sty)
+(C:\Program Files\MiKTeX\tex/latex/hyperref\pd1enc.def)
+(C:\Users\ndtua\AppData\Roaming\MiKTeX\tex/generic/intcalc\intcalc.sty)
+(C:\Program Files\MiKTeX\tex/latex/hyperref\puenc.def)
+(C:\Users\ndtua\AppData\Roaming\MiKTeX\tex/generic/bitset\bitset.sty
+(C:\Users\ndtua\AppData\Roaming\MiKTeX\tex/generic/bigintcalc\bigintcalc.sty)))
+(C:\Program Files\MiKTeX\tex/latex/hyperref\hpdftex.def
+(C:\Users\ndtua\AppData\Roaming\MiKTeX\tex/latex/rerunfilecheck\rerunfilecheck.
+sty
+(C:\Users\ndtua\AppData\Roaming\MiKTeX\tex/generic/uniquecounter\uniquecounter.
+sty))) (C:\Users\ndtua\AppData\Roaming\MiKTeX\tex/latex/hypcap\hypcap.sty
+(C:\Users\ndtua\AppData\Roaming\MiKTeX\tex/latex/letltxmacro\letltxmacro.sty))
+(C:\Users\ndtua\AppData\Roaming\MiKTeX\tex/latex/vntex\t5ptm.fd)
+
+LaTeX Warning: Unused global option(s):
+    [13pt,3p].
+
+(DoAn.aux
+
+LaTeX Warning: Label `fig:Bia' multiply defined.
+
+)
+*geometry* driver: auto-detecting
+*geometry* detected driver: pdftex
+(C:\Program Files\MiKTeX\tex/context/base/mkii\supp-pdf.mkii
+[Loading MPS to PDF converter (version 2006.09.02).]
+) (C:\Program Files\MiKTeX\tex/latex/epstopdf-pkg\epstopdf-base.sty
+(C:\Users\ndtua\AppData\Roaming\MiKTeX\tex/latex/grfext\grfext.sty)
+(C:\Program Files\MiKTeX\tex/latex/00miktex\epstopdf-sys.cfg))
+(C:\Users\ndtua\AppData\Roaming\MiKTeX\tex/latex/caption\ltcaption.sty)
+(C:\Program Files\MiKTeX\tex/latex/biblatex/lbx\english.lbx) (DoAn.bbl)
+(DoAn.out) (DoAn.out) (Bia.tex
+
+LaTeX Font Warning: Font shape `OT1/cmr/m/n' in size <6.5> not available
+(Font)              size <6> substituted on input line 42.
+
+
+LaTeX Font Warning: Font shape `OML/cmm/m/it' in size <13> not available
+(Font)              size <12> substituted on input line 42.
+
+
+LaTeX Font Warning: Font shape `OML/cmm/m/it' in size <6.5> not available
+(Font)              size <6> substituted on input line 42.
+
+
+LaTeX Font Warning: Font shape `OMS/cmsy/m/n' in size <13> not available
+(Font)              size <12> substituted on input line 42.
+
+
+LaTeX Font Warning: Font shape `OMS/cmsy/m/n' in size <6.5> not available
+(Font)              size <6> substituted on input line 42.
+
+(C:\Program Files\MiKTeX\tex/latex/base\ulasy.fd)
+
+LaTeX Font Warning: Font shape `U/lasy/m/n' in size <13> not available
+(Font)              size <12> substituted on input line 42.
+
+
+LaTeX Font Warning: Font shape `U/lasy/m/n' in size <6.5> not available
+(Font)              size <6> substituted on input line 42.
+
+(C:\Program Files\MiKTeX\tex/latex/amsfonts\umsa.fd)
+(C:\Program Files\MiKTeX\tex/latex/amsfonts\umsb.fd) [1{C:/Users/ndtua/AppData/
+Local/MiKTeX/fonts/map/pdftex/pdftex.map}{C:/Users/ndtua/AppData/Roaming/MiKTeX
+/fonts/enc/dvips/vntex/t5.enc}]) (Bia_lot.tex
+pdfTeX warning (ext4): destination with the same identifier (name{page.1}) has 
+been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.44 \end{titlepage}
+                     [1]) (Chuong/0_2_Loi_cam_on.tex) [1]
+(Chuong/0_3_Tom_tat_noi_dung.tex)
+pdfTeX warning (ext4): destination with the same identifier (name{page.}) has b
+een already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.188 \newpage
+               [1] (Chuong/0_4_Tom_tat_noi_dung_English.tex)
+pdfTeX warning (ext4): destination with the same identifier (name{page.}) has b
+een already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.194 \newpage
+               [1] (DoAn.toc
+Underfull \vbox (badness 10000) has occurred while \output is active [1]
+Underfull \vbox (badness 10000) has occurred while \output is active [2])
+[3] [4] (DoAn.lof) [5] (DoAn.lot) [6] (Chuong/0_6_Thuat_ngu.tex [7]) [8]
+Ch\uhorn \ohorn ng 1.
+(Chuong/1_Gioi_thieu.tex
+(C:\Users\ndtua\AppData\Roaming\MiKTeX\tex/latex/psnfss\ts1ptm.fd)
+Underfull \vbox (badness 10000) has occurred while \output is active
+pdfTeX warning (ext4): destination with the same identifier (name{page.1}) has 
+been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.19     \item \textbf
+                      {Ná»™i dung Gameplay:} Triá»ƒn khai tá»« 3-4 loáº¡i cÃ...
+[1]
+Underfull \vbox (badness 10000) has occurred while \output is active
+
+Package fancyhdr Warning: \headheight is too small (10.0pt): 
+(fancyhdr)                Make it at least 17.97902pt, for example:
+(fancyhdr)                \setlength{\headheight}{17.97902pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-7.97902pt}.
+
+[2{C:/Program Files/MiKTeX/fonts/enc/dvips/base/8r.enc}])
+
+Package fancyhdr Warning: \headheight is too small (10.0pt): 
+(fancyhdr)                Make it at least 17.97902pt, for example:
+(fancyhdr)                \setlength{\headheight}{17.97902pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-7.97902pt}.
+
+[3]
+Ch\uhorn \ohorn ng 2.
+(Chuong/2_Khao_sat.tex
+Underfull \hbox (badness 10000) in paragraph at lines 45--45
+[]|\T5/ptm/m/n/10 Trçng tråt $\OMS/cmsy/m/n/10 !$
+
+Underfull \hbox (badness 10000) in paragraph at lines 45--45
+[]|\T5/ptm/m/n/10 X¥y b¨y $\OMS/cmsy/m/n/10 !$
+
+Underfull \hbox (badness 10000) in paragraph at lines 45--45
+[]|\T5/ptm/m/n/10 T¼m nhu y¸u
+
+Underfull \hbox (badness 10000) in paragraph at lines 45--45
+\T5/ptm/m/n/10 ph©m $\OMS/cmsy/m/n/10 !$ \T5/ptm/m/n/10 Trèn
+
+Underfull \hbox (badness 10000) in paragraph at lines 45--45
+[]|\T5/ptm/m/n/10 Trçng tråt $\OMS/cmsy/m/n/10 !$
+
+Underfull \hbox (badness 4036) in paragraph at lines 45--45
+\T5/ptm/m/n/10 N«ng l÷ñng $\OMS/cmsy/m/n/10 !$
+
+Underfull \hbox (badness 10000) in paragraph at lines 45--45
+\T5/ptm/m/n/10 Pháng thõ $\OMS/cmsy/m/n/10 !$
+
+Underfull \hbox (badness 10000) in paragraph at lines 45--45
+\T5/ptm/m/n/10 sinh håc, tinh
+
+Underfull \hbox (badness 2111) in paragraph at lines 45--45
+[]|\T5/ptm/m/n/10 Ph¡t triºn næng
+
+Underfull \hbox (badness 10000) in paragraph at lines 45--45
+[]|\T5/ptm/m/n/10 B£o v» cêng
+
+Underfull \vbox (badness 10000) has occurred while \output is active [4]
+
+Package fancyhdr Warning: \headheight is too small (10.0pt): 
+(fancyhdr)                Make it at least 17.97902pt, for example:
+(fancyhdr)                \setlength{\headheight}{17.97902pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-7.97902pt}.
+
+[5 <./Hinhve/User Case/MainUC.png>]
+
+Package fancyhdr Warning: \headheight is too small (10.0pt): 
+(fancyhdr)                Make it at least 17.97902pt, for example:
+(fancyhdr)                \setlength{\headheight}{17.97902pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-7.97902pt}.
+
+[6 <./Hinhve/User Case/UCResourceNSurvive.png> <./Hinhve/User Case/UCFarm.png>]
+
+Underfull \vbox (badness 10000) has occurred while \output is active
+
+Package fancyhdr Warning: \headheight is too small (10.0pt): 
+(fancyhdr)                Make it at least 17.97902pt, for example:
+(fancyhdr)                \setlength{\headheight}{17.97902pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-7.97902pt}.
+
+[7 <./Hinhve/User Case/UCBuilding.png>]
+
+Package fancyhdr Warning: \headheight is too small (10.0pt): 
+(fancyhdr)                Make it at least 17.97902pt, for example:
+(fancyhdr)                \setlength{\headheight}{17.97902pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-7.97902pt}.
+
+[8 <./Hinhve/User Case/UCTrading.png>]
+(C:\Users\ndtua\AppData\Roaming\MiKTeX\tex/latex/vntex\t5pcr.fd)
+Underfull \vbox (badness 10000) has occurred while \output is active
+
+Package fancyhdr Warning: \headheight is too small (10.0pt): 
+(fancyhdr)                Make it at least 17.97902pt, for example:
+(fancyhdr)                \setlength{\headheight}{17.97902pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-7.97902pt}.
+
+[9]
+Underfull \vbox (badness 10000) has occurred while \output is active
+
+Package fancyhdr Warning: \headheight is too small (10.0pt): 
+(fancyhdr)                Make it at least 17.97902pt, for example:
+(fancyhdr)                \setlength{\headheight}{17.97902pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-7.97902pt}.
+
+[10])
+
+Package fancyhdr Warning: \headheight is too small (10.0pt): 
+(fancyhdr)                Make it at least 17.97902pt, for example:
+(fancyhdr)                \setlength{\headheight}{17.97902pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-7.97902pt}.
+
+[11]
+Ch\uhorn \ohorn ng 3.
+(Chuong/3_Cong_nghe.tex
+Underfull \vbox (badness 10000) has occurred while \output is active [12]
+Underfull \vbox (badness 10000) has occurred while \output is active
+
+Package fancyhdr Warning: \headheight is too small (10.0pt): 
+(fancyhdr)                Make it at least 17.97902pt, for example:
+(fancyhdr)                \setlength{\headheight}{17.97902pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-7.97902pt}.
+
+[13]
+Underfull \vbox (badness 10000) has occurred while \output is active
+
+Package fancyhdr Warning: \headheight is too small (10.0pt): 
+(fancyhdr)                Make it at least 17.97902pt, for example:
+(fancyhdr)                \setlength{\headheight}{17.97902pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-7.97902pt}.
+
+[14]
+Underfull \vbox (badness 10000) has occurred while \output is active
+
+Package fancyhdr Warning: \headheight is too small (10.0pt): 
+(fancyhdr)                Make it at least 17.97902pt, for example:
+(fancyhdr)                \setlength{\headheight}{17.97902pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-7.97902pt}.
+
+[15]
+Underfull \vbox (badness 10000) has occurred while \output is active
+
+Package fancyhdr Warning: \headheight is too small (10.0pt): 
+(fancyhdr)                Make it at least 17.97902pt, for example:
+(fancyhdr)                \setlength{\headheight}{17.97902pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-7.97902pt}.
+
+[16]
+Underfull \vbox (badness 10000) has occurred while \output is active
+
+Package fancyhdr Warning: \headheight is too small (10.0pt): 
+(fancyhdr)                Make it at least 17.97902pt, for example:
+(fancyhdr)                \setlength{\headheight}{17.97902pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-7.97902pt}.
+
+[17])
+
+Package fancyhdr Warning: \headheight is too small (10.0pt): 
+(fancyhdr)                Make it at least 17.97902pt, for example:
+(fancyhdr)                \setlength{\headheight}{17.97902pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-7.97902pt}.
+
+[18]
+Ch\uhorn \ohorn ng 4.
+(Chuong/4_Ket_qua_thuc_nghiem.tex
+Underfull \vbox (badness 10000) has occurred while \output is active [19]
+Underfull \vbox (badness 10000) has occurred while \output is active
+
+Package fancyhdr Warning: \headheight is too small (10.0pt): 
+(fancyhdr)                Make it at least 17.97902pt, for example:
+(fancyhdr)                \setlength{\headheight}{17.97902pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-7.97902pt}.
+
+[20]
+Underfull \vbox (badness 10000) has occurred while \output is active
+
+Package fancyhdr Warning: \headheight is too small (10.0pt): 
+(fancyhdr)                Make it at least 17.97902pt, for example:
+(fancyhdr)                \setlength{\headheight}{17.97902pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-7.97902pt}.
+
+[21 <./Hinhve/UI/UI_Main_Menu.png>]
+Underfull \vbox (badness 10000) has occurred while \output is active
+
+Package fancyhdr Warning: \headheight is too small (10.0pt): 
+(fancyhdr)                Make it at least 17.97902pt, for example:
+(fancyhdr)                \setlength{\headheight}{17.97902pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-7.97902pt}.
+
+[22 <./Hinhve/UI/UI_HUD_Gameplay.png> <./Hinhve/UI/UI_Chest_Inventory.png>]
+Underfull \vbox (badness 10000) has occurred while \output is active
+
+Package fancyhdr Warning: \headheight is too small (10.0pt): 
+(fancyhdr)                Make it at least 17.97902pt, for example:
+(fancyhdr)                \setlength{\headheight}{17.97902pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-7.97902pt}.
+
+[23 <./Hinhve/UI/UI_Crafting.png> <./Hinhve/UI/UI_Trading_Inventory.png>]
+Underfull \vbox (badness 10000) has occurred while \output is active
+
+Package fancyhdr Warning: \headheight is too small (10.0pt): 
+(fancyhdr)                Make it at least 17.97902pt, for example:
+(fancyhdr)                \setlength{\headheight}{17.97902pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-7.97902pt}.
+
+[24 <./Hinhve/UI/UI_Death_Respawn.png> <./Hinhve/Class.png>]
+Underfull \vbox (badness 10000) has occurred while \output is active
+
+Package fancyhdr Warning: \headheight is too small (10.0pt): 
+(fancyhdr)                Make it at least 17.97902pt, for example:
+(fancyhdr)                \setlength{\headheight}{17.97902pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-7.97902pt}.
+
+[25]
+Overfull \hbox (29.56642pt too wide) in paragraph at lines 128--128
+[]|\T5/pcr/m/n/13 player_save.json| 
+
+Overfull \hbox (24.7842pt too wide) in paragraph at lines 128--128
+[]|\T5/pcr/m/n/13 PlayerDataManager| 
+
+Overfull \hbox (52.99242pt too wide) in paragraph at lines 129--129
+[]|\T5/pcr/m/n/13 inventory_save.json| 
+
+Overfull \hbox (21.88342pt too wide) in paragraph at lines 130--130
+[]|\T5/pcr/m/n/13 world_save.json| 
+
+Overfull \hbox (24.13419pt too wide) in paragraph at lines 130--130
+[]|\T5/pcr/m/n/13 WorldStateManager| 
+
+Package fancyhdr Warning: \headheight is too small (10.0pt): 
+(fancyhdr)                Make it at least 17.97902pt, for example:
+(fancyhdr)                \setlength{\headheight}{17.97902pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-7.97902pt}.
+
+[26]
+Underfull \vbox (badness 10000) has occurred while \output is active
+
+Package fancyhdr Warning: \headheight is too small (10.0pt): 
+(fancyhdr)                Make it at least 17.97902pt, for example:
+(fancyhdr)                \setlength{\headheight}{17.97902pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-7.97902pt}.
+
+[27]
+Underfull \hbox (badness 1502) in paragraph at lines 171--171
+\T5/ptm/m/n/13 tory, save/load, AI v  c¡c h»
+
+Underfull \hbox (badness 10000) in paragraph at lines 172--172
+[]|\T5/ptm/m/n/13 Kho£ng
+
+Underfull \hbox (badness 3849) in paragraph at lines 173--173
+[]|\T5/ptm/m/n/13 Dung l÷ñng m¢ nguçn
+
+Underfull \hbox (badness 10000) in paragraph at lines 173--173
+[]|\T5/ptm/m/n/13 Kho£ng 0,34
+
+Underfull \hbox (badness 2653) in paragraph at lines 175--175
+[]|\T5/ptm/m/n/13 Prototype ^^_÷ñc ph¡t triºn v 
+
+Underfull \vbox (badness 10000) has occurred while \output is active
+
+Package fancyhdr Warning: \headheight is too small (10.0pt): 
+(fancyhdr)                Make it at least 17.97902pt, for example:
+(fancyhdr)                \setlength{\headheight}{17.97902pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-7.97902pt}.
+
+[28]
+Underfull \vbox (badness 10000) has occurred while \output is active
+
+Package fancyhdr Warning: \headheight is too small (10.0pt): 
+(fancyhdr)                Make it at least 17.97902pt, for example:
+(fancyhdr)                \setlength{\headheight}{17.97902pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-7.97902pt}.
+
+[29 <./Hinhve/RealUI/Game_Farming.png> <./Hinhve/RealUI/Game_Crafting_Station.p
+ng>]
+Underfull \vbox (badness 10000) has occurred while \output is active
+
+Package fancyhdr Warning: \headheight is too small (10.0pt): 
+(fancyhdr)                Make it at least 17.97902pt, for example:
+(fancyhdr)                \setlength{\headheight}{17.97902pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-7.97902pt}.
+
+[30 <./Hinhve/RealUI/Game_Chest_Inventory.png> <./Hinhve/RealUI/Game_Trading.pn
+g>]
+Underfull \vbox (badness 10000) has occurred while \output is active
+
+Package fancyhdr Warning: \headheight is too small (10.0pt): 
+(fancyhdr)                Make it at least 17.97902pt, for example:
+(fancyhdr)                \setlength{\headheight}{17.97902pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-7.97902pt}.
+
+[31 <./Hinhve/RealUI/Game_Rover_Travel.png> <./Hinhve/RealUI/Game_Bioreactor.pn
+g>]
+
+Package fancyhdr Warning: \headheight is too small (10.0pt): 
+(fancyhdr)                Make it at least 17.97902pt, for example:
+(fancyhdr)                \setlength{\headheight}{17.97902pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-7.97902pt}.
+
+[32 <./Hinhve/RealUI/Game_Building_Preview.png> <./Hinhve/RealUI/Game_Night_Def
+ense.png>]
+Underfull \hbox (badness 10000) in paragraph at lines 267--267
+[]|\T5/ptm/m/n/13 H» thèng kiºm tra ^^_õ
+
+Underfull \hbox (badness 1810) in paragraph at lines 271--271
+[]|\T5/ptm/m/n/13 Pháng thõ ban
+
+Underfull \hbox (badness 2245) in paragraph at lines 271--271
+\T5/ptm/m/n/13 ti¶u; trö ph¡t hi»n, xoay
+
+Underfull \hbox (badness 1762) in paragraph at lines 271--271
+\T5/ptm/m/n/13 h÷îng v  t§n cæng ^^_óng
+
+Underfull \vbox (badness 10000) has occurred while \output is active
+
+Package fancyhdr Warning: \headheight is too small (10.0pt): 
+(fancyhdr)                Make it at least 17.97902pt, for example:
+(fancyhdr)                \setlength{\headheight}{17.97902pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-7.97902pt}.
+
+[33]
+Overfull \hbox (35.99492pt too wide) in paragraph at lines 283--284
+\T5/pcr/m/n/13 Ap-pli-ca-tion.persistentDataPath\T5/ptm/m/n/13 . C¡c file JSON 
+nh÷ \T5/pcr/m/n/13 player_save.json\T5/ptm/m/n/13 ,
+
+Underfull \hbox (badness 1635) in paragraph at lines 293--293
+[]|\T5/ptm/m/n/13 L÷u cöc bë b¬ng JSON trong \T5/pcr/m/n/13 Ap-pli-ca-
+)
+
+Package fancyhdr Warning: \headheight is too small (10.0pt): 
+(fancyhdr)                Make it at least 17.97902pt, for example:
+(fancyhdr)                \setlength{\headheight}{17.97902pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-7.97902pt}.
+
+[34]
+Ch\uhorn \ohorn ng 5.
+(Chuong/5_Giai_phap_dong_gop.tex
+
+LaTeX Font Warning: Font shape `OT1/cmr/m/n' in size <7.58339> not available
+(Font)              size <8> substituted on input line 4.
+
+
+LaTeX Font Warning: Font shape `OT1/cmr/m/n' in size <5.41673> not available
+(Font)              size <5> substituted on input line 4.
+
+
+LaTeX Font Warning: Font shape `OML/cmm/m/it' in size <7.58339> not available
+(Font)              size <8> substituted on input line 4.
+
+
+LaTeX Font Warning: Font shape `OML/cmm/m/it' in size <5.41673> not available
+(Font)              size <5> substituted on input line 4.
+
+
+LaTeX Font Warning: Font shape `OMS/cmsy/m/n' in size <7.58339> not available
+(Font)              size <8> substituted on input line 4.
+
+
+LaTeX Font Warning: Font shape `OMS/cmsy/m/n' in size <5.41673> not available
+(Font)              size <5> substituted on input line 4.
+
+
+LaTeX Font Warning: Font shape `U/lasy/m/n' in size <7.58339> not available
+(Font)              size <8> substituted on input line 4.
+
+
+LaTeX Font Warning: Font shape `U/lasy/m/n' in size <5.41673> not available
+(Font)              size <5> substituted on input line 4.
+
+) [35]
+Ch\uhorn \ohorn ng 6.
+(Chuong/6_Ket_luan.tex
+Underfull \vbox (badness 10000) has occurred while \output is active [36]
+Underfull \vbox (badness 10000) has occurred while \output is active
+
+Package fancyhdr Warning: \headheight is too small (10.0pt): 
+(fancyhdr)                Make it at least 17.97902pt, for example:
+(fancyhdr)                \setlength{\headheight}{17.97902pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-7.97902pt}.
+
+[37])
+
+Package fancyhdr Warning: \headheight is too small (10.0pt): 
+(fancyhdr)                Make it at least 17.97902pt, for example:
+(fancyhdr)                \setlength{\headheight}{17.97902pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-7.97902pt}.
+
+[38]
+Overfull \hbox (8.1658pt too wide) in paragraph at lines 311--311
+[]\T5/ptm/m/n/13 Unity Tech-nolo-gies. ``Unity man-ual,'' Ac-cessed: Jun. 30, 2
+026. [On-line]. Avail-
+
+Overfull \hbox (1.5342pt too wide) in paragraph at lines 311--311
+\T5/ptm/m/n/13 line]. Avail-able: []$\T5/pcr/m/n/13 https : / / docs . unity3d 
+. com / Manual / prefabs -[]
+
+Overfull \hbox (16.37637pt too wide) in paragraph at lines 311--311
+[]\T5/ptm/m/n/13 Unity Tech-nolo-gies. ``Ai nav-i-ga-tion pack-age doc-u-men-ta
+-tion,'' Ac-cessed: Jun. 30,
+
+Overfull \hbox (5.89774pt too wide) in paragraph at lines 311--311
+\T5/ptm/m/n/13 2026. [On-line]. Avail-able: []$\T5/pcr/m/n/13 https : / / docs 
+. unity3d . com / Packages /
+
+Overfull \hbox (11.95633pt too wide) in paragraph at lines 311--311
+[]\T5/ptm/m/n/13 Unity Tech-nolo-gies. ``In-put sys-tem pack-age doc-u-men-ta-t
+ion,'' Ac-cessed: Jun. 30,
+
+Overfull \hbox (5.89774pt too wide) in paragraph at lines 311--311
+\T5/ptm/m/n/13 2026. [On-line]. Avail-able: []$\T5/pcr/m/n/13 https : / / docs 
+. unity3d . com / Packages /
+
+Overfull \hbox (3.69382pt too wide) in paragraph at lines 311--311
+[]\T5/ptm/m/n/13 Microsoft. ``C# lan-guage ref-er-ence,'' Ac-cessed: Jun. 30, 2
+026. [On-line]. Avail-
+
+Overfull \hbox (6.96663pt too wide) in paragraph at lines 311--311
+\T5/ptm/m/n/13 able: []$\T5/pcr/m/n/13 https : / / learn . microsoft . com / en
+ -[] us / dotnet / csharp /
+
+Overfull \hbox (15.55412pt too wide) in paragraph at lines 311--311
+\T5/ptm/m/n/13 line]. Avail-able: []$\T5/pcr/m/n/13 https : / / www . rfidjourn
+al . com / that -[] internet -[]
+[39]
+
+Package fancyhdr Warning: \headheight is too small (10.0pt): 
+(fancyhdr)                Make it at least 15.977pt, for example:
+(fancyhdr)                \setlength{\headheight}{15.977pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-5.977pt}.
+
+[40] [41]
+Ph\d {u} l\d {u}c A.
+(Chuong/Phu_luc_A.tex
+Underfull \vbox (badness 10000) has occurred while \output is active [42]
+Underfull \vbox (badness 10000) has occurred while \output is active
+
+Package fancyhdr Warning: \headheight is too small (10.0pt): 
+(fancyhdr)                Make it at least 17.97902pt, for example:
+(fancyhdr)                \setlength{\headheight}{17.97902pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-7.97902pt}.
+
+[43]
+
+Package fancyhdr Warning: \headheight is too small (10.0pt): 
+(fancyhdr)                Make it at least 17.97902pt, for example:
+(fancyhdr)                \setlength{\headheight}{17.97902pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-7.97902pt}.
+
+[44 <./Hinhve/IoT.png>])
+
+Package fancyhdr Warning: \headheight is too small (10.0pt): 
+(fancyhdr)                Make it at least 17.97902pt, for example:
+(fancyhdr)                \setlength{\headheight}{17.97902pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-7.97902pt}.
+
+[45]
+
+Package fancyhdr Warning: \headheight is too small (10.0pt): 
+(fancyhdr)                Make it at least 17.97902pt, for example:
+(fancyhdr)                \setlength{\headheight}{17.97902pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-7.97902pt}.
+
+[46 <./Hinhve/Bia.PNG> <./Hinhve/GayBia.PNG>]
+Ph\d {u} l\d {u}c B.
+(Chuong/Phu_luc_B.tex) [47] (DoAn.aux)
+
+LaTeX Font Warning: Size substitutions with differences
+(Font)              up to 1.0pt have occurred.
+
+
+LaTeX Warning: There were undefined references.
+
+
+LaTeX Warning: There were multiply-defined labels.
+
+
+Package biblatex Warning: Please (re)run BibTeX on the file(s):
+(biblatex)                DoAn
+(biblatex)                and rerun LaTeX afterwards.
+
+ )
+(see the transcript file for additional information)<C:/Program Files/MiKTeX/fo
+nts/type1/public/amsfonts/cm/cmex10.pfb><C:/Program Files/MiKTeX/fonts/type1/pu
+blic/amsfonts/cm/cmmi12.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfont
+s/cm/cmmi9.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmr12.pf
+b><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmr9.pfb><C:/Program 
+Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy10.pfb><C:/Program Files/MiKTeX
+/fonts/type1/public/amsfonts/cm/cmsy9.pfb><C:/Users/ndtua/AppData/Roaming/MiKTe
+X/fonts/type1/vntex/urwvn/ucrr8v.pfb><C:/Users/ndtua/AppData/Roaming/MiKTeX/fon
+ts/type1/vntex/urwvn/utmb8v.pfb><C:/Program Files/MiKTeX/fonts/type1/urw/times/
+utmr8a.pfb><C:/Users/ndtua/AppData/Roaming/MiKTeX/fonts/type1/vntex/urwvn/utmr8
+v.pfb><C:/Users/ndtua/AppData/Roaming/MiKTeX/fonts/type1/vntex/urwvn/utmri8v.pf
+b>
+Output written on DoAn.pdf (60 pages, 12567469 bytes).
+Transcript written on DoAn.log.

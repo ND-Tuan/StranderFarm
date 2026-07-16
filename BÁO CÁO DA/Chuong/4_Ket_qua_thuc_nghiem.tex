@@ -1,0 +1,302 @@
+\documentclass[../DoAn.tex]{subfiles}
+\begin{document}
+
+\section{Tổng quan trò chơi}
+
+\textbf{Stranded Farm} là một trò chơi 3D góc nhìn thứ nhất được phát triển dưới dạng prototype trên nền tảng PC. Trò chơi kết hợp mô phỏng nông trại, sinh tồn và phòng thủ căn cứ trong một bối cảnh khoa học viễn tưởng nhẹ. Người chơi vào vai một người vận chuyển hàng hóa không gian bị rơi xuống hành tinh xa lạ, phải tận dụng con tàu hư hỏng, phương tiện rover và các mẫu hạt giống còn sót lại để xây dựng căn cứ tạm thời.
+
+Trọng tâm của trò chơi là biến nông trại thành nguồn sống và nền tảng phát triển căn cứ. Nông sản không chỉ dùng để duy trì chỉ số sinh tồn mà còn tham gia vào kinh tế, chế tạo và hệ thống năng lượng. Từ đó, các hoạt động trồng trọt, giao dịch, xây dựng và phòng thủ được liên kết thành một trải nghiệm thống nhất thay vì tồn tại như các chức năng rời rạc.
+
+Trong phạm vi đồ án, sản phẩm tập trung hiện thực hóa các hệ thống cốt lõi gồm nông trại, sinh tồn, giao dịch, di chuyển bằng rover, quản lý năng lượng và phòng thủ ban đêm. Phong cách low-poly 3D được lựa chọn để bảo đảm hiệu năng ổn định và phù hợp với mục tiêu xây dựng một prototype có vòng lặp gameplay hoàn chỉnh.
+
+\section{Lối chơi}
+
+Khi bắt đầu, người chơi xuất hiện tại khu vực căn cứ sau vụ rơi tàu và được làm quen với các thao tác cơ bản như di chuyển, quan sát, tương tác vật thể, mở túi đồ và sử dụng công cụ. Những phút đầu tập trung vào việc nhận biết khu đất canh tác, tài nguyên ban đầu và các chỉ số sinh tồn, giúp người chơi hiểu nhanh vai trò trung tâm của nông trại.
+
+Mục tiêu trước mắt là duy trì sự sống và tạo nguồn nông sản ổn định. Khi đã có tài nguyên, người chơi mở rộng khu vực canh tác, xây dựng công trình hỗ trợ, giao dịch để lấy vật phẩm cần thiết và chuẩn bị phòng thủ. Mục tiêu dài hạn là phát triển căn cứ đủ mạnh để thu thập linh kiện, sửa chữa con tàu và rời khỏi hành tinh.
+
+Luồng chơi vận hành theo chu kỳ ngày -- đêm. Ban ngày là giai đoạn chuẩn bị: chăm sóc cây trồng, thu hoạch, chế tạo, kiểm tra nguồn điện, sắp xếp công trình hoặc di chuyển bằng rover. Ban đêm là giai đoạn phòng thủ, khi quái vật xuất hiện và tấn công nông trại. Sau mỗi đêm, người chơi đánh giá thiệt hại, sửa chữa căn cứ và điều chỉnh kế hoạch cho ngày tiếp theo.
+
+Thử thách chính nằm ở việc phân bổ thời gian và tài nguyên. Người chơi phải cân nhắc giữa ăn nông sản để sinh tồn, bán để lấy tinh thể, dùng làm nhiên liệu hoặc giữ lại cho các hoạt động khác. Quy mô nông trại càng lớn thì lợi ích càng cao, nhưng rủi ro bị tấn công và thiệt hại vào ban đêm cũng tăng theo.
+
+\section{Cơ chế của trò chơi}
+
+\subsection{Luật}
+Nhân vật có các chỉ số sống còn như máu và độ đói; nếu độ đói giảm quá thấp, trạng thái nhân vật bị ảnh hưởng và có thể dẫn đến thất bại. Cây trồng chỉ phát triển trên ô đất hợp lệ và cần được chăm sóc theo đúng điều kiện. Công trình chỉ được đặt tại vị trí không bị cản trở; các công trình tự động cần đủ năng lượng để hoạt động. Khi quái vật tấn công, cây trồng hoặc công trình có thể bị phá hủy nếu không được bảo vệ.
+
+\subsection{Mô hình thế giới}
+Thế giới trò chơi gồm khu nông trại trung tâm và các khu vực phụ cận phục vụ giao dịch hoặc di chuyển bằng rover. Các đối tượng chính liên kết theo chuỗi tài nguyên: cây trồng tạo nông sản, nông sản được tiêu thụ hoặc trao đổi, tài nguyên thu được dùng cho xây dựng, nâng cấp và vận hành căn cứ. Trò chơi sử dụng các thành phần vật lý cơ bản của Unity như va chạm, trọng lực, vùng tương tác và kiểm tra vị trí đặt công trình để bảo đảm thao tác trong không gian 3D rõ ràng.
+
+\subsection{Các hành động của nhân vật}
+Người chơi điều khiển nhân vật ở góc nhìn thứ nhất, tương tác trực tiếp với vật thể trong tầm nhìn. Các hành động chính gồm thu thập vật phẩm, quản lý túi đồ, sử dụng thức ăn, cuốc đất, gieo hạt, tưới nước, thu hoạch, đặt hoặc phá dỡ công trình, giao dịch với NPC và sử dụng rover. Trong phòng thủ, trọng tâm không phải chiến đấu trực tiếp mà là bố trí và duy trì hiệu quả của các công trình bảo vệ.
+
+\subsection{Luồng màn hình}
+Từ màn hình chính, người chơi bắt đầu hoặc tiếp tục phiên chơi và được đưa vào bản đồ nông trại. Trong quá trình chơi, các giao diện con như túi đồ, giao dịch, xây dựng, rover và trạng thái nhân vật được mở theo ngữ cảnh tương tác. Khi đóng các giao diện này, trò chơi quay lại góc nhìn gameplay chính.
+
+\subsection{Các tùy chọn trò chơi}
+Các tùy chọn hiện tại tập trung vào bắt đầu trò chơi, tiếp tục trạng thái đã lưu và thoát game. Hệ thống lưu trữ giữ lại các thông tin chính như trạng thái nhân vật, tài nguyên, vị trí và tiến trình nông trại. Prototype chưa triển khai các tùy chọn nâng cao như chỉnh độ khó, mã gian lận hoặc nội dung ẩn.
+
+\subsection{Phản hồi cho người chơi}
+Trò chơi phản hồi qua giao diện chỉ số, trạng thái đối tượng và thay đổi trực quan trong thế giới. Thanh máu, độ đói, tài nguyên và năng lượng cho biết tình hình hiện tại. Mô hình xem trước khi xây dựng báo vị trí hợp lệ hoặc không hợp lệ, còn sự phát triển của cây trồng, hoạt động của trụ phòng thủ và thiệt hại sau mỗi đêm giúp người chơi đánh giá hiệu quả chiến lược.
+
+\section{Thiết kế chi tiết}
+\subsection{Thiết kế giao diện}
+Giao diện của \textbf{Stranded Farm} được thiết kế theo hướng tối giản, ưu tiên khả năng quan sát và thao tác nhanh trong góc nhìn thứ nhất. Các màn hình sử dụng bố cục phẳng, đường viền rõ, vùng tương tác lớn và bảng màu trung tính để không che khuất không gian 3D phía sau. Trên màn hình gameplay, các thông tin sống còn như máu, độ đói, thời gian và năng lượng được đặt ở rìa màn hình; thanh công cụ nhanh nằm phía dưới để người chơi có thể đổi vật phẩm mà không cần mở toàn bộ túi đồ.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.78\textwidth]{Hinhve/UI/UI_Main_Menu.png}
+    \caption{Thiết kế giao diện màn hình chính}
+    \label{fig:ui_main_menu}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.78\textwidth]{Hinhve/UI/UI_HUD_Gameplay.png}
+    \caption{Thiết kế giao diện HUD trong màn hình gameplay}
+    \label{fig:ui_hud_gameplay}
+\end{figure}
+
+Đối với các màn hình quản lý vật phẩm, giao diện được tổ chức theo dạng lưới ô vuông nhằm thống nhất cách hiển thị túi đồ, rương chứa và khu vực chế tạo. Cách bố trí này giúp người chơi dễ so sánh số lượng vật phẩm, kéo thả giữa các khu vực và nhận biết nhanh ô trống còn lại. Màn hình rương chia rõ hai vùng \textit{Chest} và \textit{Inventory}; màn hình chế tạo bổ sung khu vực công thức, nguyên liệu đầu vào và kết quả đầu ra.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.78\textwidth]{Hinhve/UI/UI_Chest_Inventory.png}
+    \caption{Thiết kế giao diện rương đồ và túi đồ}
+    \label{fig:ui_chest_inventory}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.78\textwidth]{Hinhve/UI/UI_Crafting.png}
+    \caption{Thiết kế giao diện chế tạo vật phẩm}
+    \label{fig:ui_crafting}
+\end{figure}
+
+Các giao diện giao dịch và tương tác đặc biệt vẫn giữ cấu trúc chung với túi đồ để giảm chi phí học thao tác cho người chơi. Vùng nội dung chính phía trên được dùng cho danh sách vật phẩm hoặc thông tin của NPC, còn phần dưới hiển thị kho đồ cá nhân để người chơi thực hiện mua, bán hoặc chuyển vật phẩm.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.78\textwidth]{Hinhve/UI/UI_Trading_Inventory.png}
+    \caption{Thiết kế giao diện giao dịch kết hợp túi đồ}
+    \label{fig:ui_trading_inventory}
+\end{figure}
+
+Ngoài các màn hình trong gameplay, trò chơi còn có màn hình chính và màn hình hồi sinh. Màn hình chính chỉ giữ các lựa chọn cần thiết như tiếp tục, chơi mới, thiết lập và thoát game. Khi nhân vật thất bại, màn hình hồi sinh hiển thị thông báo ngắn gọn cùng nút \textit{Respawn}, giúp người chơi nhanh chóng quay lại vòng lặp chơi mà không phải thao tác qua nhiều lớp menu.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.78\textwidth]{Hinhve/UI/UI_Death_Respawn.png}
+    \caption{Thiết kế giao diện thất bại và hồi sinh}
+    \label{fig:ui_death_respawn}
+\end{figure}
+\subsection{Thiết kế lớp}
+Thiết kế lớp của \textbf{Stranded Farm} được chia theo các hệ thống gameplay chính nhằm giảm sự phụ thuộc trực tiếp giữa các thành phần. Các lớp điều khiển người chơi, nông trại, kho đồ, phòng thủ, năng lượng, giao dịch và lưu trữ được tổ chức thành từng cụm chức năng riêng. Sơ đồ lớp tổng quát được trình bày ở Hình \ref{fig:class_diagram}.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\textwidth]{Hinhve/Class.png}
+    \caption{Sơ đồ lớp tổng quát của trò chơi Stranded Farm}
+    \label{fig:class_diagram}
+\end{figure}
+
+\textbf{Player} là lớp trung tâm của hệ thống người chơi, lưu các trạng thái quan trọng như máu, độ đói và vị trí hiện tại. Lớp này chịu trách nhiệm xử lý các hành động cơ bản gồm di chuyển, tương tác, tiêu thụ thức ăn và hồi sinh. Thông qua hành động tương tác, người chơi có thể kích hoạt các hệ thống khác như trồng trọt, mở kho đồ, giao dịch hoặc di chuyển bằng rover.
+
+\textbf{Soild} đại diện cho ô đất canh tác trong hệ thống nông trại. Lớp này lưu trạng thái sử dụng của ô đất, cây trồng hiện tại và trạng thái trưởng thành của cây. Các phương thức chính gồm gieo cây, cập nhật quá trình phát triển, thu hoạch và nhận sát thương khi bị quái vật tấn công. Việc cho \textit{Soild} kế thừa cơ chế lưu trữ giúp trạng thái nông trại có thể được phục hồi khi tải lại game.
+
+\textbf{InventoryController} quản lý danh sách vật phẩm của người chơi và cung cấp các thao tác thêm, xóa, kiểm tra số lượng vật phẩm. Đây là lớp trung gian quan trọng giữa các hệ thống như trồng trọt, chế tạo, giao dịch và năng lượng, vì hầu hết hành động của người chơi đều làm thay đổi tài nguyên trong túi đồ. \textbf{CraftingStation} sử dụng dữ liệu từ kho đồ để kiểm tra công thức, tiêu hao nguyên liệu và tạo ra vật phẩm mới.
+
+\textbf{Defender} và \textbf{Monster} là hai lớp chính của hệ thống phòng thủ. \textit{Defender} quản lý các thông số như tầm bắn, sát thương và lượng điện tiêu thụ, đồng thời thực hiện tìm mục tiêu, xoay hướng và tấn công. Ngược lại, \textit{Monster} lưu máu, sát thương và tầm đánh, sau đó tìm ô đất hoặc cây trồng gần nhất để di chuyển tới và phá hoại. Cặp lớp này tạo nên mối quan hệ đối kháng trực tiếp giữa hệ thống phòng thủ của người chơi và hiểm họa ban đêm.
+
+\textbf{Merchant} và \textbf{Rover} hỗ trợ tiến trình mở rộng ngoài khu nông trại. \textit{Merchant} quản lý danh sách vật phẩm giao dịch và thực hiện trao đổi dựa trên số lượng vật phẩm người chơi sở hữu. \textit{Rover} chịu trách nhiệm quét các điểm đến, hiển thị lựa chọn di chuyển và dịch chuyển người chơi tới khu vực làng phù hợp. Hai lớp này giúp tài nguyên không chỉ đến từ trồng trọt tại căn cứ mà còn từ hoạt động giao dịch và khám phá.
+
+\textbf{GameManager} quản lý các trạng thái toàn cục như năng lượng hiện tại, tốc độ tạo điện, tốc độ tiêu thụ điện và số ngày đã trôi qua. Các hệ thống tạo năng lượng như \textbf{Bioreactor} hoặc \textbf{CrystalReactor} bổ sung điện cho GameManager, trong khi công trình phòng thủ tiêu thụ điện để hoạt động. Bên cạnh đó, \textbf{SaveSystem} và \textbf{SaveableObject} đảm nhiệm việc lưu/tải dữ liệu người chơi, kho đồ và trạng thái thế giới, giúp tiến trình chơi được duy trì giữa các phiên.
+
+\textbf{UIController} đóng vai trò cầu nối giữa dữ liệu gameplay và giao diện người dùng. Lớp này hiển thị các màn hình như túi đồ, chế tạo, giao dịch, di chuyển và máy phát năng lượng; đồng thời cập nhật trạng thái sống còn, năng lượng và các thông tin phản hồi cần thiết. Nhờ tách riêng lớp giao diện, các hệ thống gameplay có thể thay đổi trạng thái nội bộ mà không cần trực tiếp quản lý chi tiết hiển thị.
+
+Nhìn chung, sơ đồ lớp thể hiện cách các hệ thống giao tiếp thông qua các lớp quản lý và đối tượng trung gian thay vì liên kết chặt trực tiếp. Cách tổ chức này phù hợp với mục tiêu prototype, đồng thời tạo nền tảng để mở rộng thêm cây trồng, công trình, quái vật hoặc loại tài nguyên mới trong tương lai.
+\subsection{Thiết kế cơ sở dữ liệu}
+Do \textbf{Stranded Farm} là prototype game chạy cục bộ trên PC, dự án không sử dụng hệ quản trị cơ sở dữ liệu quan hệ như MySQL hoặc SQL Server. Thay vào đó, dữ liệu được lưu dưới dạng các file JSON trong thư mục \texttt{Application.persistentDataPath} của Unity. Cách thiết kế này phù hợp với phạm vi đồ án vì dữ liệu chủ yếu phục vụ lưu/tải tiến trình chơi trên cùng một máy, không yêu cầu đồng bộ nhiều người dùng hoặc truy vấn phức tạp.
+
+Hệ thống lưu trữ được chia thành ba nhóm dữ liệu chính: dữ liệu người chơi, dữ liệu túi đồ và dữ liệu trạng thái thế giới. Mỗi nhóm dữ liệu có lớp quản lý riêng, giúp việc lưu/tải độc lập và giảm rủi ro hỏng toàn bộ tiến trình khi một nhóm dữ liệu gặp lỗi.
+
+\begin{table}[H]
+\centering
+\begin{tabular}{|p{0.22\textwidth}|p{0.25\textwidth}|p{0.43\textwidth}|}
+\hline
+\textbf{File dữ liệu} & \textbf{Lớp quản lý} & \textbf{Nội dung lưu trữ} \\ \hline
+\texttt{player\_save.json} & \texttt{PlayerDataManager} & Máu, độ đói, âm lượng nhạc/hiệu ứng, vị trí và hướng quay của người chơi. \\ \hline
+\texttt{inventory\_save.json} & \texttt{SaveSystem} & Danh sách container, tên vật phẩm và số lượng vật phẩm trong từng container. \\ \hline
+\texttt{world\_save.json} & \texttt{WorldStateManager} & Danh sách đối tượng có thể lưu trong thế giới, mã định danh, loại đối tượng, vị trí, hướng quay và trạng thái riêng của từng đối tượng. \\ \hline
+\end{tabular}
+\caption{Các nhóm dữ liệu lưu trữ của trò chơi}
+\label{tab:save_data_groups}
+\end{table}
+
+\textbf{PlayerData} lưu các thông tin gắn trực tiếp với nhân vật. Các tọa độ vị trí và quaternion hướng quay được tách thành các trường số thực để Unity có thể tuần tự hóa ổn định bằng \texttt{JsonUtility}. Khi tải game, \texttt{PlayerDataManager} đọc file JSON, phục hồi máu, độ đói, thiết lập âm thanh và đưa nhân vật về vị trí đã lưu nếu dữ liệu hợp lệ.
+
+\textbf{InventorySaveData} lưu trạng thái túi đồ theo cấu trúc container. Mỗi \texttt{ContainerData} có tên riêng và chứa danh sách \texttt{InventoryItemData}; mỗi phần tử chỉ lưu tên vật phẩm và số lượng. Khi tải lại, hệ thống dùng tên vật phẩm để tìm \texttt{InventoryItem} tương ứng trong danh sách tài nguyên đã được \texttt{GameManager} nạp, sau đó gán lại vào các ô trong giao diện kho đồ.
+
+\textbf{WorldSaveData} dùng để lưu trạng thái các đối tượng tồn tại trong bản đồ, chẳng hạn ô đất canh tác, rương đồ hoặc công trình được người chơi đặt xuống. Mỗi đối tượng kế thừa \texttt{SaveableObject} sẽ có \texttt{objectID} duy nhất và tự đăng ký với \texttt{WorldStateManager}. Khi lưu, hệ thống ghi lại loại prefab, vị trí, hướng quay và chuỗi \texttt{stateData} chứa trạng thái đặc thù của đối tượng. Ví dụ, \texttt{SoildData} lưu trạng thái ô đất đã sử dụng hay chưa, cây đã trưởng thành hay chưa và thời gian còn lại để cây phát triển; \texttt{ChestData} lưu danh sách vật phẩm đang nằm trong rương.
+
+Quy trình lưu/tải tổng quát được điều phối bởi \texttt{SaveLoadManager}. Khi người chơi lưu hoặc hệ thống tự động lưu theo chu kỳ, lớp này lần lượt gọi lưu dữ liệu người chơi, túi đồ và thế giới. Khi bắt đầu phiên chơi, dữ liệu thế giới được tải trước để khôi phục các đối tượng trên bản đồ, sau đó dữ liệu túi đồ và dữ liệu người chơi được áp dụng. Thiết kế này giúp trạng thái game được phục hồi theo đúng thứ tự phụ thuộc giữa đối tượng, vật phẩm và nhân vật.
+
+\section{Xây dựng ứng dụng}
+\subsection{Thư viện và công cụ sử dụng}
+Quá trình xây dựng prototype được thực hiện bằng ba công cụ chính: Unity để phát triển trò chơi, Visual Studio Code để lập trình C\#, và Blender để chỉnh sửa hoặc chuẩn bị một số tài nguyên 3D.
+
+\begin{table}[H]
+\centering
+\begin{tabular}{|p{0.24\textwidth}|p{0.28\textwidth}|p{0.38\textwidth}|}
+\hline
+\textbf{Mục đích} & \textbf{Công cụ/Thư viện} & \textbf{Vai trò trong dự án} \\ \hline
+Nền tảng phát triển trò chơi & Unity 6000.3.11f1 & Xây dựng môi trường 3D, quản lý scene, prefab, vật lý, giao diện, gameplay và build prototype PC. \\ \hline
+IDE lập trình & Visual Studio Code & Viết, chỉnh sửa và quản lý mã nguồn C\# cho các hệ thống gameplay, UI và lưu trữ dữ liệu. \\ \hline
+Thiết kế tài nguyên 3D & Blender 5.1 & Chỉnh sửa, kiểm tra và chuẩn bị mô hình 3D phục vụ phong cách low-poly của trò chơi. \\ \hline
+\end{tabular}
+\caption{Danh sách công cụ và thư viện sử dụng}
+\label{tab:tools_and_libraries}
+\end{table}
+
+\subsection{Kết quả đạt được}
+Sản phẩm đạt được là một prototype trò chơi 3D góc nhìn thứ nhất chạy trong môi trường Unity, hiện thực đầy đủ vòng lặp gameplay cốt lõi của \textbf{Stranded Farm}. Người chơi có thể di chuyển trong bản đồ, quản lý chỉ số sinh tồn, trồng trọt, thu hoạch, sử dụng túi đồ, chế tạo vật phẩm, mở rương, giao dịch, di chuyển bằng rover, vận hành lò phản ứng sinh học, xây dựng công trình phòng thủ và chống lại quái vật vào ban đêm.
+
+Về mặt kỹ thuật, dự án đã xây dựng các hệ thống chính gồm Player System, Farming System, Inventory \& Crafting System, Trading System, Travel System, Power System, Defense System, UI System và Save/Load System. Các hệ thống này được tổ chức theo hướng mô-đun, có khả năng trao đổi dữ liệu thông qua lớp quản lý hoặc đối tượng trung gian, giúp giảm phụ thuộc trực tiếp giữa các thành phần gameplay.
+
+\begin{table}[H]
+\centering
+\begin{tabular}{|p{0.32\textwidth}|p{0.18\textwidth}|p{0.4\textwidth}|}
+\hline
+\textbf{Hạng mục} & \textbf{Kết quả} & \textbf{Ghi chú} \\ \hline
+Số lượng script C\# trong \texttt{Assets/Scripts} & 89 & Bao gồm gameplay, UI, inventory, save/load, AI và các hệ thống hỗ trợ. \\ \hline
+Tổng số dòng mã nguồn C\# & Khoảng 12.012 dòng & Thống kê theo các file \texttt{.cs} trong thư mục script chính. \\ \hline
+Dung lượng mã nguồn script & Khoảng 0,34 MB & Chỉ tính riêng các file mã nguồn C\#. \\ \hline
+Định dạng lưu dữ liệu & JSON & Lưu trạng thái người chơi, túi đồ và thế giới cục bộ. \\ \hline
+Nền tảng chạy thử & PC & Prototype được phát triển và kiểm thử trong Unity Editor. \\ \hline
+\end{tabular}
+\caption{Thống kê kết quả xây dựng prototype}
+\label{tab:prototype_result_stats}
+\end{table}
+
+\subsection{Minh họa các chức năng chính}
+Các hình dưới đây minh họa một số chức năng đã được hiện thực trong prototype. Ảnh chụp được lấy trực tiếp từ quá trình chạy game trong Unity, thể hiện giao diện thực tế thay vì bản thiết kế khung ở phần trước.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.82\textwidth]{Hinhve/RealUI/Game_Farming.png}
+    \caption{Chức năng trồng trọt và chăm sóc cây trên ô đất canh tác}
+    \label{fig:game_farming}
+\end{figure}
+
+Chức năng trồng trọt cho phép người chơi sử dụng công cụ và hạt giống trong thanh vật phẩm nhanh để gieo trồng trên các ô đất hợp lệ. Trạng thái cây được hiển thị trực tiếp trong thế giới 3D, giúp người chơi quan sát tiến trình phát triển mà không cần mở màn hình riêng.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.82\textwidth]{Hinhve/RealUI/Game_Crafting_Station.png}
+    \caption{Chức năng chế tạo vật phẩm tại trạm crafting}
+    \label{fig:game_crafting_station}
+\end{figure}
+
+Màn hình chế tạo hiển thị danh sách công thức, nguyên liệu cần thiết, số lượng chế tạo và vật phẩm đầu ra. Khi người chơi xác nhận, hệ thống kiểm tra tài nguyên trong túi đồ, trừ nguyên liệu và thêm vật phẩm mới vào kho.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.82\textwidth]{Hinhve/RealUI/Game_Chest_Inventory.png}
+    \caption{Chức năng rương đồ và quản lý túi đồ}
+    \label{fig:game_chest_inventory}
+\end{figure}
+
+Giao diện rương đồ chia thành hai vùng rõ ràng: khu vực lưu trữ của rương và túi đồ của người chơi. Cách bố trí dạng lưới giúp việc chuyển vật phẩm, kiểm tra số lượng và sắp xếp tài nguyên trở nên trực quan.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.82\textwidth]{Hinhve/RealUI/Game_Trading.png}
+    \caption{Chức năng giao dịch với NPC}
+    \label{fig:game_trading}
+\end{figure}
+
+Chức năng giao dịch cho phép người chơi đổi nông sản hoặc vật phẩm lấy tài nguyên khác. Màn hình hiển thị tỉ lệ trao đổi, số lượng giao dịch và túi đồ hiện tại để người chơi cân nhắc trước khi xác nhận.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.82\textwidth]{Hinhve/RealUI/Game_Rover_Travel.png}
+    \caption{Chức năng di chuyển giữa các khu vực bằng rover}
+    \label{fig:game_rover_travel}
+\end{figure}
+
+Rover hỗ trợ người chơi di chuyển giữa căn cứ và các khu vực làng. Giao diện hiển thị tên điểm đến, khoảng cách và nút xác nhận di chuyển, đóng vai trò mở rộng không gian chơi ngoài khu nông trại chính.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.82\textwidth]{Hinhve/RealUI/Game_Bioreactor.png}
+    \caption{Chức năng lò phản ứng sinh học tạo năng lượng}
+    \label{fig:game_bioreactor}
+\end{figure}
+
+Lò phản ứng sinh học cho phép người chơi đưa vật phẩm phù hợp vào khu vực nhiên liệu để tạo năng lượng cho căn cứ. Đây là chức năng liên kết trực tiếp tài nguyên nông trại với hệ thống điện và phòng thủ.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.82\textwidth]{Hinhve/RealUI/Game_Building_Preview.png}
+    \caption{Chức năng xem trước vị trí đặt công trình}
+    \label{fig:game_building_preview}
+\end{figure}
+
+Khi xây dựng, hệ thống hiển thị mô hình xem trước của công trình tại vị trí con trỏ. Màu sắc và vị trí preview giúp người chơi đánh giá công trình có thể đặt hợp lệ hay không trước khi xác nhận.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.82\textwidth]{Hinhve/RealUI/Game_Night_Defense.png}
+    \caption{Chức năng phòng thủ nông trại vào ban đêm}
+    \label{fig:game_night_defense}
+\end{figure}
+
+Vào ban đêm, quái vật xuất hiện và tiến vào khu vực nông trại. Các trụ phòng thủ đã xây dựng sẽ tự động phát hiện, xoay hướng và tấn công mục tiêu, thể hiện mối liên kết giữa xây dựng, năng lượng và bảo vệ tài nguyên.
+
+\section{Kiểm thử}
+Hoạt động kiểm thử được thực hiện theo hướng kiểm thử thủ công trong Unity Editor và trên bản chạy thử của game. Do sản phẩm là prototype gameplay, trọng tâm kiểm thử đặt vào các luồng chức năng cốt lõi có ảnh hưởng trực tiếp đến vòng lặp chơi: trồng trọt, quản lý túi đồ, chế tạo, giao dịch, năng lượng, xây dựng, phòng thủ ban đêm và lưu/tải dữ liệu. Kỹ thuật chính được sử dụng là kiểm thử hộp đen theo kịch bản sử dụng, kết hợp kiểm thử hồi quy sau mỗi lần chỉnh sửa chức năng.
+
+\begin{table}[H]
+\centering
+\begin{tabular}{|p{0.2\textwidth}|p{0.34\textwidth}|p{0.34\textwidth}|}
+\hline
+\textbf{Chức năng} & \textbf{Kịch bản kiểm thử} & \textbf{Kết quả mong đợi} \\ \hline
+Sinh tồn & Giảm chỉ số đói theo thời gian, sử dụng thức ăn trong túi đồ. & Chỉ số đói thay đổi đúng; vật phẩm thức ăn bị trừ sau khi sử dụng. \\ \hline
+Trồng trọt & Cuốc đất, gieo hạt, chờ cây phát triển và thu hoạch. & Ô đất đổi trạng thái đúng; cây lớn theo thời gian; nông sản được thêm vào túi đồ. \\ \hline
+Túi đồ và rương & Mở rương, chuyển vật phẩm giữa rương và túi đồ. & Số lượng vật phẩm cập nhật đúng ở cả hai vùng lưu trữ. \\ \hline
+Chế tạo & Chọn công thức, thay đổi số lượng và xác nhận chế tạo. & Hệ thống kiểm tra đủ nguyên liệu, trừ nguyên liệu và tạo vật phẩm đầu ra. \\ \hline
+Giao dịch & Chọn vật phẩm giao dịch với NPC và xác nhận trao đổi. & Vật phẩm đầu vào bị trừ, vật phẩm hoặc tinh thể nhận được được cộng vào túi đồ. \\ \hline
+Năng lượng & Nạp vật phẩm vào lò phản ứng sinh học. & Nhiên liệu bị tiêu thụ và chỉ số năng lượng của căn cứ tăng tương ứng. \\ \hline
+Xây dựng & Chọn công trình, xem preview, đặt tại vị trí hợp lệ và thử đặt tại vị trí không hợp lệ. & Công trình chỉ được đặt khi vị trí hợp lệ; tài nguyên bị trừ sau khi xây dựng thành công. \\ \hline
+Phòng thủ ban đêm & Chuyển sang ban đêm, để quái vật tiếp cận nông trại có trụ phòng thủ. & Quái vật tìm đường tới mục tiêu; trụ phát hiện, xoay hướng và tấn công đúng mục tiêu. \\ \hline
+Lưu/tải & Lưu game sau khi thay đổi vị trí, túi đồ và trạng thái nông trại; sau đó tải lại. & Dữ liệu người chơi, túi đồ và trạng thái thế giới được phục hồi đúng. \\ \hline
+\end{tabular}
+\caption{Các trường hợp kiểm thử chức năng chính}
+\label{tab:functional_test_cases}
+\end{table}
+
+Kết quả kiểm thử cho thấy các chức năng chính đã hoạt động đúng theo kịch bản đặt ra và có thể kết hợp thành vòng lặp gameplay hoàn chỉnh. Một số lỗi nhỏ phát sinh trong quá trình phát triển như vật phẩm không cập nhật UI sau khi tải lại, công trình preview chưa chặn đúng vị trí va chạm hoặc dữ liệu rương chưa được phục hồi đầy đủ đã được xử lý bằng cách bổ sung cập nhật giao diện sau khi load, kiểm tra collider khi đặt công trình và mở rộng dữ liệu lưu trạng thái thế giới. Sau khi sửa, các kịch bản trên được kiểm thử lại và đạt yêu cầu trong phạm vi prototype.
+
+\section{Triển khai}
+Sản phẩm được triển khai dưới dạng bản build chạy cục bộ trên PC, không yêu cầu máy chủ hoặc kết nối mạng. Quá trình đóng gói được thực hiện bằng Unity thông qua chức năng \textit{Build Settings}, lựa chọn nền tảng Windows và xuất ra file thực thi \texttt{.exe} kèm thư mục dữ liệu đi cùng. Người dùng chỉ cần chạy file \texttt{.exe} để khởi động trò chơi.
+
+Mô hình triển khai của prototype gồm ba thành phần chính: file thực thi của trò chơi, thư mục dữ liệu build do Unity sinh ra và thư mục lưu dữ liệu người chơi trong \texttt{Application.persistentDataPath}. Các file JSON như \texttt{player\_save.json}, \texttt{inventory\_save.json} và \texttt{world\_save.json} được tạo trong quá trình chơi để lưu tiến trình cục bộ. Nhờ vậy, bản build có thể tiếp tục phiên chơi trước đó mà không cần cơ sở dữ liệu bên ngoài.
+
+\begin{table}[H]
+\centering
+\begin{tabular}{|p{0.3\textwidth}|p{0.58\textwidth}|}
+\hline
+\textbf{Hạng mục triển khai} & \textbf{Mô tả} \\ \hline
+Nền tảng build & Windows PC. \\ \hline
+Định dạng sản phẩm & File thực thi \texttt{.exe} và thư mục dữ liệu do Unity sinh ra. \\ \hline
+Môi trường chạy & Máy tính cá nhân có hỗ trợ đồ họa 3D cơ bản. \\ \hline
+Dữ liệu lưu trữ & Lưu cục bộ bằng JSON trong \texttt{Application.persistentDataPath}. \\ \hline
+Phạm vi triển khai & Triển khai thử nghiệm nội bộ phục vụ đánh giá prototype. \\ \hline
+\end{tabular}
+\caption{Thông tin triển khai prototype}
+\label{tab:deployment_info}
+\end{table}
+
+Sau khi build, sản phẩm được kiểm tra lại bằng cách khởi động file \texttt{.exe}, bắt đầu phiên chơi mới, thực hiện một số thao tác chính và thoát game để kiểm tra khả năng lưu/tải. Kết quả triển khai đáp ứng mục tiêu của đồ án: trò chơi có thể chạy độc lập trên PC, không phụ thuộc Unity Editor trong quá trình trải nghiệm.
+
+\end{document}

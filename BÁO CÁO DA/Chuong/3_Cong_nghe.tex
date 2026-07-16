@@ -1,0 +1,124 @@
+\documentclass[../DoAn.tex]{subfiles}
+\begin{document}
+
+
+Chương này tập trung trình bày chi tiết về các nền tảng công nghệ, công cụ phát triển và giải pháp thuật toán được lựa chọn áp dụng trong đồ án. Nội dung dưới đây sẽ phân tích chuyên sâu các tính năng nổi bật của từng công cụ, lý do lựa chọn so với các giải pháp thay thế, từ đó định hình cơ sở kỹ thuật vững chắc để hiện thực hóa các yêu cầu chức năng và phi chức năng của trò chơi \textbf{Stranded Farm}.
+
+\section{Nền tảng phát triển và Công cụ hỗ trợ chuyên sâu}
+\label{section:3.1}
+
+\subsection{Nền tảng phát triển trò chơi Unity Engine}
+Dự án lựa chọn \textbf{Unity Engine} (phiên bản hỗ trợ dài hạn LTS) làm môi trường phát triển và vận hành chính để xây dựng prototype cho trò chơi 3D \textit{Stranded Farm}. Unity là một hệ sinh thái hoàn chỉnh cung cấp các công cụ mạnh mẽ từ quản lý tài nguyên, mô phỏng vật lý đến tối ưu hóa hiệu suất phần cứng.
+
+\noindent \textbf{Các tính năng nổi bật được ứng dụng trong đề tài:}
+\begin{itemize}
+    \item \textbf{Hệ thống cấu trúc dữ liệu ScriptableObject:} Đây là tính năng cốt lõi giúp hiện thực hóa tư duy thiết kế dạng mô-đun. Thay vì lưu trữ dữ liệu thuộc tính trực tiếp trên các cấu trúc mã nguồn gây lãng phí bộ nhớ khi tạo hàng loạt thực thể, \textit{ScriptableObject} cho phép lưu trữ dữ liệu độc lập dưới dạng  \textit{Assets}. Trong dự án, toàn bộ thông số của 4 loại cây trồng (thời gian chín, chỉ số dinh dưỡng) và 3 loại quái vật (máu, tốc độ di chuyển, lực sát thương) được cấu hình thông qua các file dữ liệu này. Khi thay đổi thông số để cân bằng game, lập trình viên chỉ cần chỉnh sửa trên giao diện trực quan của Unity mà không cần biên dịch lại mã nguồn C\#.
+    \item \textbf{Cơ chế quản lý Prefab và Prefab Variants:} Hệ thống \textit{Prefab} cho phép đóng gói các đối tượng trò chơi (GameObject) hoàn chỉnh bao gồm cả mô hình 3D, vật lý và các script điều khiển đi kèm để tái sử dụng linh hoạt. Dự án áp dụng \textit{Prefab Variants} để thiết kế hệ thống công trình phòng thủ: một cấu trúc lớp cơ sở (Defender) được thiết kế thành một Prefab gốc, từ đó các biến thể như Trụ súng máy, Trụ ên lửa hay Trụ pháo được kế thừa và phát triển riêng biệt, giúp giảm thiểu trùng lặp tài nguyên và tối ưu hóa thời gian lập trình.
+    \item \textbf{Hệ thống vật lý 3D tích hợp (PhysX):} Unity cung cấp bộ xử lý vật lý mạnh mẽ, hỗ trợ tính toán va chạm theo thời gian thực giữa đạn của tháp phòng thủ và quái vật thông qua các thành phần \textit{Collider} và \textit{Rigidbody}. Cơ chế \textit{Layer-based Collision Matrix} được cấu hình chặt chẽ để phân loại các lớp va chạm (ví dụ: đạn chỉ va chạm với quái vật, không va chạm với cây trồng), giúp giảm tải đáng kể chi phí tính toán CPU.
+    \item \textbf{Hệ thống Universal Render Pipeline (URP):} Để đáp ứng yêu cầu vận hành mượt mà trên các cấu hình máy tính phổ thông, dự án cấu hình bộ dựng hình URP. URP giúp tối ưu hóa luồng xử lý đồ họa (Rendering Pipeline), giảm thiểu số lượng \textit{Draw Calls} thông qua tính năng \textit{SRP Batcher}, cực kỳ phù hợp với phong cách đồ họa Low-poly của dự án.
+\end{itemize}
+
+\noindent \textbf{Đánh giá giải pháp thay thế:} 
+\begin{itemize}
+    \item \textit{Unreal Engine:} Mặc dù sở hữu công nghệ dựng hình AAA vượt trội (Nanite, Lumen), Unreal Engine đòi hỏi cấu hình phần cứng phát triển và vận hành rất cao. Ngôn ngữ C++ hoặc Blueprint của Unreal có độ phức tạp lớn, không tối ưu cho một dự án prototype tập trung vào tính logic tuần hoàn và đồ họa đa giác thấp như \textit{Stranded Farm}.
+    \item \textit{Godot Engine:} Là một engine nguồn mở, nhẹ và đang phát triển mạnh. Tuy nhiên, hệ thống tài liệu, cộng đồng hỗ trợ mảng đồ họa 3D và các thư viện bổ trợ xử lý AI tìm đường của Godot chưa thực sự hoàn thiện và ổn định bằng Unity. 
+\end{itemize}
+Do đó, Unity Engine là lựa chọn tối ưu và toàn diện nhất cho đề tài này.
+
+\subsection{Môi trường lập trình Visual Studio Code (VS Code)}
+Để triển khai hệ thống mã nguồn script bằng ngôn ngữ C\#, dự án lựa chọn \textbf{Visual Studio Code} làm môi trường phát triển tích hợp (IDE) chính thức thay vì các bộ IDE cồng kềnh truyền thống.
+
+\noindent \textbf{Các tính năng nổi bật được ứng dụng trong đề tài:}
+\begin{itemize}
+    \item \textbf{Bộ công cụ mở rộng C\# Dev Kit:} Tiện ích mở rộng chính thức này mang lại trải nghiệm quản lý giải pháp chuẩn xác cho cấu hình dự án Unity. C\# Dev Kit kết hợp với máy chủ ngôn ngữ \textit{Roslyn} giúp phân tích cú pháp chuyên sâu, tự động phát hiện lỗi logic ngay trong quá trình gõ phím và hỗ trợ điều hướng mã nguồn nhanh chóng (Go to Definition, Find All References).
+    \item \textbf{Tính năng gợi ý mã thông minh IntelliSense:} Hỗ trợ lập trình viên tự động hoàn thành các câu lệnh, hiển thị danh sách các hàm và thuộc tính của các lớp đối tượng trong Unity (như \textit{Transform, Vector3, Instantiate}). Tính năng này đẩy nhanh tốc độ viết mã và hạn chế tối đa các lỗi sai chính tả đối với các thư viện lập trình lớn.
+    \item \textbf{Tích hợp trình gỡ lỗi Unity Debugger chuyên sâu:} VS Code cho phép đính kèm trực tiếp quy trình kiểm thử vào tiến trình đang chạy của Unity Engine (\textit{Attach to Unity}). Lập trình viên có thể đặt các điểm dừng, theo dõi sự thay đổi giá trị của các biến theo thời gian thực và phân tích ngăn xếp cuộc gọi để truy tìm nguyên nhân các lỗi logic phức tạp như sập lưới điện hay quái vật kẹt đường đi.
+    \item \textbf{Tối ưu hóa tài nguyên hệ thống:} Khác với các IDE nặng, VS Code có kiến trúc gọn nhẹ, chiếm dụng bộ nhớ RAM rất thấp. Điều này cho phép máy tính chạy song song cả Unity Editor và môi trường code một cách mượt mà, loại bỏ hiện tượng giật lag khi chuyển đổi qua lại giữa hai cửa sổ làm việc.
+\end{itemize}
+
+\noindent \textbf{Đánh giá giải pháp thay thế:}
+\begin{itemize}
+    \item \textit{Visual Studio Community:} Đây là IDE mặc định đi kèm khi cài đặt Unity. Tuy nhiên, nó tiêu tốn tài nguyên phần cứng quá lớn, thời gian khởi động và đồng bộ hóa mã nguồn mỗi khi Unity cập nhật rất chậm, làm giảm hiệu suất làm việc.
+    \item \textit{JetBrains Rider:} Là một IDE chuyên dụng cho Unity với nhiều tính năng thông minh vượt trội. Tuy nhiên, Rider là phần mềm thương mại có thu phí bản quyền cao, không phù hợp với điều kiện tiếp cận của một dự án sinh viên.
+\end{itemize}
+
+\subsection{Hệ thống quản lý phiên bản Git}
+Công tác quản lý mã nguồn, lưu trữ lịch sử phát triển và bảo vệ an toàn dữ liệu của dự án \textit{Stranded Farm} được thực hiện nghiêm ngặt thông qua hệ thống quản lý phiên bản phân tán \textbf{Git}.
+
+\noindent \textbf{Các tính năng nổi bật được ứng dụng trong đề tài:}
+\begin{itemize}
+    \item \textbf{Cơ chế phân nhánh độc lập (Branching Workflow):} Đây là tính năng quan trọng nhất giúp lập trình viên thử nghiệm các tính năng cốt lõi một cách an toàn. Nhánh chính (`main` hoặc `master`) luôn được giữ ở trạng thái ổn định và có thể chạy được. Khi phát triển các mô-đun mới (ví dụ: `feature/farming-system`, `feature/rover-physics`, hoặc `feature/night-wave-ai`), lập trình viên sẽ tách ra một nhánh riêng biệt. Sau khi tính năng được kiểm thử hoàn chỉnh và không phát sinh lỗi, nhánh đó mới được hợp nhất (\textit{Merge}) trở lại nhánh chính.
+    \item \textbf{Kiểm soát trạng thái thay thế (Commit History):} Mỗi thay đổi trong mã nguồn hoặc cấu hình scene được đóng gói kèm theo các thông điệp (\textit{Commit Message}) rõ ràng. Điều này tạo ra một dòng lịch sử phát triển minh bạch, giúp dễ dàng tra cứu, so sánh sự khác biệt của mã nguồn qua từng giai đoạn và có thể hoàn tác về trạng thái ổn định trước đó nếu gặp lỗi nghiêm trọng.
+    \item \textbf{Cấu hình tệp tin loại trừ (.gitignore chuyên dụng cho Unity):} Do Unity tự động sinh ra rất nhiều tệp tin tạm thời trong quá trình vận hành (như thư mục `Library/`, `Temp/`, `Logs/` hay các file giải pháp `.csproj`), dự án cấu hình một tệp `.gitignore` chuẩn hóa. Tính năng này giúp Git bỏ qua các tệp tin rác, chỉ tập trung theo dõi các tài sản thực tế trong thư mục `Assets/` và cấu hình hệ thống trong `ProjectSettings/`, giữ cho kho lưu trữ luôn gọn nhẹ và tối ưu tốc độ đồng bộ.
+\end{itemize}
+
+\section{Kiến trúc phần mềm và Các mẫu thiết kế (Design Patterns)}
+\label{section:3.2}
+Để xây dựng một hệ thống game có tính mở rộng cao và tối ưu hóa hiệu năng, đồ án áp dụng bốn mẫu thiết kế phần mềm kinh điển trong lập trình game bao gồm: Singleton, Observer, State, và Object Pooling.
+
+\subsection{Singleton}
+\textbf{Singleton} được áp dụng cho các lớp quản lý cấp cao có tính duy nhất trong suốt vòng đời của trò chơi, bao gồm \textit{GameManager} (quản lý trạng thái vòng lặp ngày/đêm, điều kiện thắng thua) và \textit{UIManager} (điều khiển giao diện màn hình, thanh chỉ số sinh tồn và lưới điện).
+
+\noindent \textbf{Nguyên lý và vai trò trong hệ thống:}
+Pattern này đảm bảo rằng mỗi lớp quản lý chỉ có duy nhất một thực thể (\textit{Instance}) được khởi tạo toàn cục. Các đối tượng khác trong trò chơi (như tháp phòng thủ cần kiểm tra lượng điện từ GameManager, hoặc quái vật chết cần thông báo cộng điểm lên UIManager) có thể truy cập trực tiếp vào thực thể này thông qua cú pháp toàn cục `GameManager.Instance` hoặc `UIManager.Instance` mà không cần phải lưu trữ tham chiếu thủ công. Điều này làm tinh gọn cấu trúc kết nối mã nguồn giữa các tầng quản lý và thực thể thực thi.
+
+\subsection{Observer (Hướng sự kiện)}
+Để giải quyết bài toán giao tiếp giữa các mô-đun độc lập (Farming, Survival, Defense, Energy) mà không gây ra hiện tượng Tight Coupling, hệ thống sử dụng mẫu thiết kế \textbf{Observer} thông qua cơ chế `event` và `delegate` của ngôn ngữ C\#.
+
+\noindent \textbf{Nguyên lý và vai trò trong hệ thống:}
+Hệ thống hoạt động theo mô hình Đối tượng phát tín hiệu (\textit{Publisher}) và Đối tượng nhận tín hiệu (\textit{Subscriber}). Ví dụ, khi Hệ thống Trồng trọt thu hoạch thành công nông sản, nó phát ra một sự kiện `OnCropHarvested`. Hệ thống Quản lý Năng lượng đăng ký lắng nghe sự kiện này và tự động cộng tài nguyên sinh khối vào lò phản ứng sinh học; đồng thời Hệ thống Sinh tồn cũng có thể lắng nghe sự kiện này để cập nhật nguồn thức ăn sẵn có. Do các hệ thống chỉ tương tác qua tín hiệu trung gian, lập trình viên có thể thêm, bớt hoặc chỉnh sửa một mô-đun mà hoàn toàn không làm ảnh hưởng hay gây lỗi đến các mô-đun còn lại.
+
+\subsection{Object Pooling}
+Trong các đợt tấn công ban đêm, hệ thống yêu cầu sinh ra liên tục hàng loạt thực thể bao gồm quái vật và các viên đạn bắn ra từ hệ thống tháp phòng thủ. Việc sử dụng các hàm khởi tạo và hủy mặc định của Unity (`Instantiate` và `Destroy`) sẽ buộc hệ thống phải liên tục cấp phát và giải phóng bộ nhớ trên RAM. Điều này dẫn đến việc trình thu gom rác (\textit{Garbage Collector - GC}) của Unity bị kích hoạt đột ngột, gây ra hiện tượng tụt khung hình. Đồ án áp dụng \textbf{Object Pooling} để giải quyết triệt để vấn đề này.
+
+\noindent \textbf{Nguyên lý hoạt động:}
+Khi trò chơi khởi chạy, một số lượng thực thể cố định (ví dụ: 100 viên đạn) được khởi tạo trước và lưu trữ ở trạng thái ẩn (In-active) trong một danh sách lưu trữ (Pool). Khi tháp phòng thủ khai hỏa thay vì tạo mới, hệ thống sẽ yêu cầu Pool lấy ra một viên đạn có sẵn và chuyển sang trạng thái Active. Khi viên đạn va chạm vào quái vật hoặc bay hết tầm xa, thay vì bị xóa bỏ, viên đạn được tắt kích hoạt và hoàn trả về Pool để tái sử dụng cho lần bắn tiếp theo. Kỹ thuật này giúp giữ mức tiêu thụ bộ nhớ RAM luôn ở trạng thái ổn định lý tưởng và đảm bảo hiệu năng trò chơi mượt mà.
+
+
+\subsection{ State (Finite State Machine - FSM)}
+Quái vật ban đêm sở hữu nhiều hành vi phức tạp phụ thuộc vào bối cảnh môi trường. Để quản lý và kiểm soát các hành vi này một cách tường minh, đồ án triển khai mẫu thiết kế \textbf{State} để xây dựng một máy trạng thái hữu hạn cho AI của quái vật.
+
+\noindent \textbf{Các trạng thái cốt lõi được phân rã bao gồm:}
+\begin{itemize}
+    \item \textbf{Idle (Đứng im/Chờ):} Trạng thái mặc định khi quái vật vừa được sinh ra hoặc đang chờ đồng bộ dữ liệu đợt tấn công.
+    \item \textbf{Move (Di chuyển):} Kích hoạt thuật toán tìm đường NavMesh để hướng về phía nông trại hoặc con tàu của người chơi.
+    \item \textbf{Attack (Tấn công):} Kích hoạt khi khoảng cách giữa quái vật và mục tiêu nhỏ hơn tầm đánh. Quái vật dừng lại và thực hiện trừ máu của đối tượng bị tấn công theo chu kỳ thời gian.
+    \item \textbf{Die (Chết):} Kích hoạt khi lượng máu của quái vật về 0. Trạng thái này dừng toàn bộ logic tìm đường, hủy va chạm, thực hiện hiệu ứng hoạt ảnh biến mất và trả thực thể về pool.
+\end{itemize}
+Việc đóng gói mỗi trạng thái thành một lớp độc lập giúp loại bỏ các cấu trúc câu lệnh rẽ nhánh `if-else` hoặc `switch-case` quá dài, giúp mã nguồn AI trở nên tường minh, dễ gỡ lỗi và dễ dàng bổ sung trạng thái mới (ví dụ: trạng thái Hoảng sợ hoặc Choáng).
+
+
+\section{Thuật toán định tuyến và Trí tuệ nhân tạo (AI)}
+\label{section:3.3}
+
+\subsection{Thuật toán tìm đường cho quái vật ban đêm}
+Vào ban đêm, quái vật xuất hiện tại các điểm sinh quái ở rìa bản đồ và cần tìm đường ngắn nhất vượt qua địa hình để tấn công khu vực trung tâm nông trại. Để xử lý bài toán này một cách tự động và tối ưu, dự án áp dụng hệ thống \textbf{Unity NavMesh} dựa trên nền tảng cốt lõi là thuật toán \textbf{A* (A-Star)}.
+
+\noindent \textbf{Nguyên lý giải thuật:}
+Bản đồ không gian 3D của trò chơi được Unity tiến hành tính toán trước và nướng (\textit{Bake}) thành một lưới bề mặt phẳng hai chiều mô tả các khu vực có thể di chuyển được (Navigation Mesh). Thuật toán $A^*$ hoạt động dựa trên việc duyệt đồ thị của lưới này để tìm ra lộ trình tối ưu bằng cách sử dụng hàm đánh giá tổng chi phí tại mỗi nút:
+
+\begin{equation}
+f(n) = g(n) + h(n)
+\end{equation}
+
+Trong đó:
+\begin{itemize}
+    \item $g(n)$ là chi phí thực tế đã tiêu tốn để di chuyển từ điểm xuất phát ban đầu đến nút hiện tại $n$ trên lưới địa hình.
+    \item $h(n)$ là hàm khoảng cách ước lượng (Heuristic) từ nút hiện tại $n$ đến mục tiêu cuối cùng (vị trí con tàu hoặc người chơi). Dự án áp dụng công thức tính khoảng cách Euclidean trong không gian 3D làm hàm Heuristic:
+    \begin{equation}
+    h(n) = \sqrt{(x_{target} - x_n)^2 + (y_{target} - y_n)^2 + (z_{target} - z_n)^2}
+    \end{equation}
+\end{itemize}
+
+Tại mỗi bước lặp, thuật toán sẽ chọn nút có giá trị $f(n)$ nhỏ nhất trong tập các nút đang xét để mở rộng đường đi, đảm bảo AI tìm được đường ngắn nhất đến mục tiêu với chi phí tính toán tối ưu hơn nhiều so với các thuật toán tìm kiếm mù như Breadth-First Search (BFS) hay Dijkstra.
+
+\subsection{Cơ chế xử lý va chạm và cập nhật đường đi động}
+Một thách thức lớn trong thể loại game kết hợp Tower Defense là địa hình bản đồ liên tục bị thay đổi do người chơi có thể tự do xây dựng thêm các công trình phòng thủ, đặt các hàng rào chắn hoặc các trụ súng mới ngay trên đường di chuyển của quái vật.
+
+Để giải quyết bài toán này, dự án triển khai giải pháp kết hợp thành phần \textbf{NavMeshAgent} (gắn trên quái vật) và \textbf{NavMeshObstacle} (gắn trên các công trình phòng thủ):
+\begin{itemize}
+    \item Khi một công trình được người chơi đặt xuống, thành phần \textit{NavMeshObstacle} của công trình đó được kích hoạt ở chế độ \textit{Carving} (Khắc địa hình).
+    \item Ngay lập tức, một "lỗ hổng" tương ứng với kích thước hình học của công trình sẽ được khoét trực tiếp lên lưới NavMesh chung của bản đồ theo thời gian thực.
+    \item Sự thay đổi này sẽ kích hoạt một sự kiện khiến các \textit{NavMeshAgent} của quái vật đang di chuyển gần đó tự động nhận biết đường đi cũ đã bị chặn. Hệ thống AI của quái vật (đang vận hành ở trạng thái \textit{Move} của máy trạng thái State) lập tức gọi lại thuật toán $A^*$ để tính toán lại một lộ trình mới đi vòng qua công trình vừa xây dựng để tiếp tục tiếp cận mục tiêu mà không bị hiện tượng đi xuyên qua vật thể hoặc bị kẹt góc.
+\end{itemize}
+\end{document}

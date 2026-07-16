@@ -1,0 +1,83 @@
+\ttl@change@i {\@ne }{chapter}{0.0cm}{\bfseries \vspace {0.3cm}}{{\bfseries {\scshape } CHƯƠNG \thecontentslabel .\ }}{}{\titlerule *[0.3pc]{.}\contentspage }\relax 
+\ttl@change@v {chapter}{}{}{}\relax 
+\ttl@change@i {\@ne }{section}{0.0cm}{\vspace {0.3cm}}{\thecontentslabel \ }{}{\titlerule *[0.3pc]{.}\contentspage }\relax 
+\ttl@change@v {section}{}{}{}\relax 
+\ttl@change@i {\@ne }{subsection}{1.0cm}{\vspace {0.3cm}}{\thecontentslabel \ }{}{\titlerule *[0.3pc]{.}\contentspage }\relax 
+\ttl@change@v {subsection}{}{}{}\relax 
+\thispagestyle {empty}
+\contentsline {chapter}{\numberline {1}GIỚI THIỆU ĐỀ TÀI}{1}{chapter.1}%
+\contentsline {section}{\numberline {1.1}Đặt vấn đề}{1}{section.1.1}%
+\contentsline {section}{\numberline {1.2}Mục tiêu và phạm vi đề tài}{1}{section.1.2}%
+\contentsline {section}{\numberline {1.3}Định hướng giải pháp}{2}{section.1.3}%
+\contentsline {section}{\numberline {1.4}Bố cục đồ án}{2}{section.1.4}%
+\contentsline {chapter}{\numberline {2}KHẢO SÁT VÀ PHÂN TÍCH YÊU CẦU}{4}{chapter.2}%
+\contentsline {section}{\numberline {2.1}Khảo sát hiện trạng}{4}{section.2.1}%
+\contentsline {subsection}{\numberline {2.1.1}Các sản phẩm khảo sát}{4}{subsection.2.1.1}%
+\contentsline {subsection}{\numberline {2.1.2}Bảng so sánh và đề xuất tính năng cải tiến}{5}{subsection.2.1.2}%
+\contentsline {section}{\numberline {2.2}Tổng quan chức năng}{5}{section.2.2}%
+\contentsline {subsection}{\numberline {2.2.1}Biểu đồ use case tổng quát}{5}{subsection.2.2.1}%
+\contentsline {subsection}{\numberline {2.2.2}Biểu đồ use case phân rã chức năng sinh tồn và quản lý tài nguyên}{6}{subsection.2.2.2}%
+\contentsline {subsection}{\numberline {2.2.3}Biểu đồ use case phân rã chức năng trồng trọt}{6}{subsection.2.2.3}%
+\contentsline {subsection}{\numberline {2.2.4}Biểu đồ use case phân rã chức năng quản lý công trình}{7}{subsection.2.2.4}%
+\contentsline {subsection}{\numberline {2.2.5}Biểu đồ use case phân rã chức năng giao dịch}{8}{subsection.2.2.5}%
+\contentsline {section}{\numberline {2.3}Đặc tả chức năng}{8}{section.2.3}%
+\contentsline {subsection}{\numberline {2.3.1}Đặc tả use case chức năng sinh tồn và quản lý tài nguyên}{8}{subsection.2.3.1}%
+\contentsline {subsection}{\numberline {2.3.2}Đặc tả use case chức năng trồng trọt}{9}{subsection.2.3.2}%
+\contentsline {subsection}{\numberline {2.3.3}Đặc tả use case chức năng quản lý công trình}{9}{subsection.2.3.3}%
+\contentsline {subsection}{\numberline {2.3.4}Đặc tả use case chức năng giao dịch}{10}{subsection.2.3.4}%
+\contentsline {section}{\numberline {2.4}Yêu cầu phi chức năng}{10}{section.2.4}%
+\contentsline {chapter}{\numberline {3}NỀN TẢNG LÝ THUYẾT VÀ CÔNG NGHỆ SỬ DỤNG}{12}{chapter.3}%
+\contentsline {section}{\numberline {3.1}Nền tảng phát triển và Công cụ hỗ trợ chuyên sâu}{12}{section.3.1}%
+\contentsline {subsection}{\numberline {3.1.1}Nền tảng phát triển trò chơi Unity Engine}{12}{subsection.3.1.1}%
+\contentsline {subsection}{\numberline {3.1.2}Môi trường lập trình Visual Studio Code (VS Code)}{13}{subsection.3.1.2}%
+\contentsline {subsection}{\numberline {3.1.3}Hệ thống quản lý phiên bản Git}{14}{subsection.3.1.3}%
+\contentsline {section}{\numberline {3.2}Kiến trúc phần mềm và Các mẫu thiết kế (Design Patterns)}{15}{section.3.2}%
+\contentsline {subsection}{\numberline {3.2.1}Singleton}{15}{subsection.3.2.1}%
+\contentsline {subsection}{\numberline {3.2.2}Observer (Hướng sự kiện)}{15}{subsection.3.2.2}%
+\contentsline {subsection}{\numberline {3.2.3}Object Pooling}{16}{subsection.3.2.3}%
+\contentsline {subsection}{\numberline {3.2.4} State (Finite State Machine - FSM)}{16}{subsection.3.2.4}%
+\contentsline {section}{\numberline {3.3}Thuật toán định tuyến và Trí tuệ nhân tạo (AI)}{17}{section.3.3}%
+\contentsline {subsection}{\numberline {3.3.1}Thuật toán tìm đường cho quái vật ban đêm}{17}{subsection.3.3.1}%
+\contentsline {subsection}{\numberline {3.3.2}Cơ chế xử lý va chạm và cập nhật đường đi động}{17}{subsection.3.3.2}%
+\contentsline {chapter}{\numberline {4}THIẾT KẾ TRÒ CHƠI}{19}{chapter.4}%
+\contentsline {section}{\numberline {4.1}Tổng quan trò chơi}{19}{section.4.1}%
+\contentsline {section}{\numberline {4.2}Lối chơi}{19}{section.4.2}%
+\contentsline {section}{\numberline {4.3}Cơ chế của trò chơi}{20}{section.4.3}%
+\contentsline {subsection}{\numberline {4.3.1}Luật}{20}{subsection.4.3.1}%
+\contentsline {subsection}{\numberline {4.3.2}Mô hình thế giới}{20}{subsection.4.3.2}%
+\contentsline {subsection}{\numberline {4.3.3}Các hành động của nhân vật}{20}{subsection.4.3.3}%
+\contentsline {subsection}{\numberline {4.3.4}Luồng màn hình}{20}{subsection.4.3.4}%
+\contentsline {subsection}{\numberline {4.3.5}Các tùy chọn trò chơi}{20}{subsection.4.3.5}%
+\contentsline {subsection}{\numberline {4.3.6}Phản hồi cho người chơi}{21}{subsection.4.3.6}%
+\contentsline {section}{\numberline {4.4}Thiết kế chi tiết}{21}{section.4.4}%
+\contentsline {subsection}{\numberline {4.4.1}Thiết kế giao diện}{21}{subsection.4.4.1}%
+\contentsline {subsection}{\numberline {4.4.2}Thiết kế lớp}{24}{subsection.4.4.2}%
+\contentsline {subsection}{\numberline {4.4.3}Thiết kế cơ sở dữ liệu}{26}{subsection.4.4.3}%
+\contentsline {section}{\numberline {4.5}Xây dựng ứng dụng}{27}{section.4.5}%
+\contentsline {subsection}{\numberline {4.5.1}Thư viện và công cụ sử dụng}{27}{subsection.4.5.1}%
+\contentsline {subsection}{\numberline {4.5.2}Kết quả đạt được}{28}{subsection.4.5.2}%
+\contentsline {subsection}{\numberline {4.5.3}Minh họa các chức năng chính}{28}{subsection.4.5.3}%
+\contentsline {section}{\numberline {4.6}Kiểm thử}{32}{section.4.6}%
+\contentsline {section}{\numberline {4.7}Triển khai}{34}{section.4.7}%
+\contentsline {chapter}{\numberline {5}CÁC GIẢI PHÁP VÀ ĐÓNG GÓP NỔI BẬT}{35}{chapter.5}%
+\contentsline {chapter}{\numberline {6}KẾT LUẬN VÀ HƯỚNG PHÁT TRIỂN}{36}{chapter.6}%
+\contentsline {section}{\numberline {6.1}Kết luận}{36}{section.6.1}%
+\contentsline {section}{\numberline {6.2}Hướng phát triển}{37}{section.6.2}%
+\contentsline {chapter}{TÀI LIỆU THAM KHẢO}{40}{section*.33}%
+\contentsline {chapter}{PHỤ LỤC}{42}{section*.34}%
+\ttl@change@i {\@ne }{chapter}{0.0cm}{\bfseries \vspace {0.3cm}}{{\bfseries {\scshape } \thecontentslabel .\ }}{}{\titlerule *[0.3pc]{.}\contentspage }\relax 
+\ttl@change@v {chapter}{}{}{}\relax 
+\contentsline {chapter}{\numberline {A}HƯỚNG DẪN VIẾT ĐỒ ÁN TỐT NGHIỆP}{42}{appendix.1.A}%
+\contentsline {section}{\numberline {A.1}Ngành học}{43}{section.1.A.1}%
+\contentsline {section}{\numberline {A.2}Đánh dấu (bullet) và đánh số (numering)}{43}{section.1.A.2}%
+\contentsline {section}{\numberline {A.3}Cách thêm bảng}{44}{section.1.A.3}%
+\contentsline {section}{\numberline {A.4}Chèn hình ảnh}{44}{section.1.A.4}%
+\contentsline {section}{\numberline {A.5}Tài liệu tham khảo}{45}{section.1.A.5}%
+\contentsline {paragraph}{Cách liệt kê}{45}{paragraph*.37}%
+\contentsline {paragraph}{Các loại tài liệu tham khảo}{45}{paragraph*.38}%
+\contentsline {section}{\numberline {A.6}Cách viết phương trình và công thức toán học}{45}{section.1.A.6}%
+\contentsline {section}{\numberline {A.7}Qui cách đóng quyển}{45}{section.1.A.7}%
+\contentsline {chapter}{\numberline {B}ĐẶC TẢ USE CASE}{47}{appendix.1.B}%
+\contentsline {section}{\numberline {B.1}Đặc tả use case ``Thống kê tình hình mượn sách''}{47}{section.1.B.1}%
+\contentsline {section}{\numberline {B.2}Đặc tả use case ``Đăng ký làm thẻ mượn''}{47}{section.1.B.2}%
+\contentsfinish 

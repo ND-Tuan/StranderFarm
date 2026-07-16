@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 51f3433b374801146ac2ffe3d57e1724, type: 3}
+  m_Name: Note
+  m_EditorClassIdentifier: Assembly-CSharp::InventoryItem
+  icon: {fileID: 21300000, guid: 66d684d06df0a8648a5d0939b0438a02, type: 3}
+  itemPrefab: {fileID: 7841482343797275740, guid: 5ed1ac85e7b1934449638945392abfb4, type: 3}
+  type: 3
+  itemName: Note
+  itemDescription: Automates item transportation between structures.
+  maxItemsCount: 50

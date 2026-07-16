@@ -1,0 +1,185 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: Recipes
+  m_EditorClassIdentifier: Unity.Addressables.Editor::UnityEditor.AddressableAssets.Settings.AddressableAssetGroup
+  m_GroupName: Recipes
+  m_GUID: 8328a7eb1943a48458a5e173fb274220
+  m_SerializeEntries:
+  - m_GUID: 047dc0e2e13f87648aba35d14e4986fb
+    m_Address: Assets/DataPack/Recipes/Lamp.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - recipe
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4669072d1a078f54e851c7cec34e8c5d
+    m_Address: Assets/DataPack/Recipes/Drone.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - recipe
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5aca16009b2dbde4e9e7436776ec8dd9
+    m_Address: Assets/DataPack/Recipes/Chest.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - recipe
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 812ffbdee4e55254db529298accd095f
+    m_Address: Assets/DataPack/Recipes/Havester.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - recipe
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a1000000000000000000000000000001
+    m_Address: Assets/DataPack/Recipes/BasicCPU.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - recipe
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a1000000000000000000000000000002
+    m_Address: Assets/DataPack/Recipes/AdvanceCPU.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - recipe
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a1000000000000000000000000000003
+    m_Address: Assets/DataPack/Recipes/Hoe.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - recipe
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a1000000000000000000000000000004
+    m_Address: Assets/DataPack/Recipes/CraftingStation.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - recipe
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a1000000000000000000000000000005
+    m_Address: Assets/DataPack/Recipes/Bioreactor.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - recipe
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a1000000000000000000000000000006
+    m_Address: Assets/DataPack/Recipes/Canon.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - recipe
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a1000000000000000000000000000007
+    m_Address: Assets/DataPack/Recipes/RocketLaucher.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - recipe
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: acbcc70a9d7aceb49ad8a9b48ffaf298
+    m_Address: Assets/DataPack/Recipes/Battery.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - recipe
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: eeb5069f75fecf84aa4b4c6d31c59882
+    m_Address: Assets/DataPack/Recipes/Gatling.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - recipe
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6d85b6fa40bd4c4294a42d32d76c20c1
+    m_Address: Assets/DataPack/Recipes/Pump.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - recipe
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 72a714ea4a744191bf003d86cb668acd
+    m_Address: Assets/DataPack/Recipes/Sprinkler.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - recipe
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: cda2799ee9404ea18d51fa666efa18c8
+    m_Address: Assets/DataPack/Recipes/CopperWire.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - recipe
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8b2de9e61fca4700b45aa85eed936bbb
+    m_Address: Assets/DataPack/Recipes/Note.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - recipe
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 39555b174e65494c8e0bd2ca8c1f0bf7
+    m_Address: Assets/DataPack/Recipes/SignalCoil.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - recipe
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: da651a951ccd45a4a3a5824029fa9f38
+    m_Address: Assets/DataPack/Recipes/PowerRegulator.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - recipe
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ae3089e08f9c45df8fbc45ec848c18dc
+    m_Address: Assets/DataPack/Recipes/RadarProcessor.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - recipe
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 73de4a70afef4080ac282f49c64141c6
+    m_Address: Assets/DataPack/Recipes/RadarUpgradeChip.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - recipe
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e2000000000000000000000000000002
+    m_Address: Assets/DataPack/Recipes/EngineRepairModule.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - recipe
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e2000000000000000000000000000005
+    m_Address: Assets/DataPack/Recipes/ReinforcedConductor.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - recipe
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e2000000000000000000000000000007
+    m_Address: Assets/DataPack/Recipes/ThermalControlMatrix.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - recipe
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e2000000000000000000000000000009
+    m_Address: Assets/DataPack/Recipes/NavigationSyncCore.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - recipe
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e200000000000000000000000000000b
+    m_Address: Assets/DataPack/Recipes/EngineControlCore.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - recipe
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e200000000000000000000000000000d
+    m_Address: Assets/DataPack/Recipes/PlasmaIgnitionAssembly.asset
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - recipe
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: 64cfca9904dfcd647adebf42ead0139c, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: fbc4dfab1f4afcb45a9e117c9f7c65bf, type: 2}
+    - {fileID: 11400000, guid: 35239d3f7b8ef124bbdbef05df8c91a7, type: 2}

@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 51f3433b374801146ac2ffe3d57e1724, type: 3}
+  m_Name: Gatling
+  m_EditorClassIdentifier: Assembly-CSharp::InventoryItem
+  icon: {fileID: 21300000, guid: 9a1882f5a1b23c54bb78e0cfbb470e9f, type: 3}
+  itemPrefab: {fileID: 7841482343797275740, guid: 4c99d582fdcd1f248a7bc47c3762a469, type: 3}
+  type: 3
+  itemName: Gatling Gun
+  itemDescription: A powerfull weapon with long fire range
+  maxItemsCount: 64

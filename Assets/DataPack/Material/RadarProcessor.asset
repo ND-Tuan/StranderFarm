@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 51f3433b374801146ac2ffe3d57e1724, type: 3}
+  m_Name: RadarProcessor
+  m_EditorClassIdentifier: Assembly-CSharp::InventoryItem
+  icon: {fileID: 21300000, guid: 1ae72d593a04454e8432dd2da02abb9d, type: 3}
+  itemPrefab: {fileID: 7521589556759735655, guid: 7b7f517a9e3ac32439b69bf629244c98, type: 3}
+  type: 2
+  itemName: Radar Processor
+  itemDescription: A calibrated processor designed to decode long-range radar echoes.
+  maxItemsCount: 64

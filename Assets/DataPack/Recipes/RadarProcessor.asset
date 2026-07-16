@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4840eea7f96c84f48a3e8d90a088bb82, type: 3}
+  m_Name: RadarProcessor
+  m_EditorClassIdentifier: Assembly-CSharp::RecipeSO
+  resultItem: {fileID: 11400000, guid: 95a77e7e9a5b40f4b400d36ce5a81ad7, type: 2}
+  requiredMaterials:
+  - item: {fileID: 11400000, guid: e17923cd1b60f8f48b92d41d77a876ca, type: 2}
+    amount: 1
+  - item: {fileID: 11400000, guid: c30d91cc320e41cd971d16930552a8af, type: 2}
+    amount: 1
+  - item: {fileID: 11400000, guid: d2bed45cbf8edd3449f40cf07bbbf5f1, type: 2}
+    amount: 2

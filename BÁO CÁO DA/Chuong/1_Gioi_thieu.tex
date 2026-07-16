@@ -1,0 +1,47 @@
+\documentclass[../DoAn.tex]{subfiles}
+\begin{document}
+
+\section{Đặt vấn đề}
+\label{section:1.1}
+Trong những năm gần đây, ngành công nghiệp phát triển trò chơi điện tử chứng kiến sự bùng nổ mạnh mẽ của các tựa game kết hợp nhiều thể loại (hybrid genres), mang lại trải nghiệm mới lạ và tăng tính giữ chân người chơi. Tuy nhiên, việc cân bằng giữa các cơ chế vận hành hoàn toàn khác biệt trong cùng một không gian trải nghiệm vẫn là một bài toán thách thức đối với các nhà phát triển game độc lập hoặc các dự án quy mô nhỏ.
+
+Xuất phát từ thực tế đó, đề tài hướng tới việc nghiên cứu quy trình thiết kế và phát triển một trò chơi 3D góc nhìn thứ nhất mang tên \textbf{Stranded Farm}. Trò chơi là sự giao thoa thử nghiệm giữa ba thể loại quen thuộc: mô phỏng nông trại (Farming Simulation), phòng thủ căn cứ (Tower Defense) và quản lý sinh tồn (Survival). Việc giải quyết thành công bài toán tích hợp các hệ thống này không chỉ tạo ra một sản phẩm giải trí có tính chiều sâu, mà còn cung cấp một mô hình tham khảo hữu ích về cách thiết kế kiến trúc mã nguồn dạng mô-đun (modular), giúp các nhà phát triển tối ưu hóa tài nguyên và dễ dàng mở rộng tính năng cho các dự án game có tính chất tương tự trong tương lai.
+
+\section{Mục tiêu và phạm vi đề tài}
+\label{section:1.2}
+Hiện nay, các sản phẩm trên thị trường thường tập trung khai thác chuyên sâu vào một khía cạnh cố định: các tựa game nông trại thuần túy có xu hướng mang tính chất thư giãn nhưng thiếu đi sự kịch tính; ngược lại, các tựa game phòng thủ hoặc sinh tồn lại quá áp lực và thiếu không gian cho người chơi sáng tạo, xây dựng hậu phương. Sự kết hợp giữa các yếu tố này thường thấy ở các tựa game 2D hoặc góc nhìn từ trên xuống (top-down), trong khi các trải nghiệm tương tự dưới góc nhìn thứ nhất (first-person) trong không gian 3D vẫn chưa được khai thác rộng rãi do độ phức tạp trong việc thiết kế tương tác và tầm nhìn của người chơi.
+
+Hạn chế hiện tại của các dự án tích hợp nhiều cơ chế là sự rời rạc, các tính năng không bổ trợ cho nhau tạo cảm giác quá tải hoặc nhàm chán. Mục tiêu của đề tài này là xây dựng hoàn chỉnh một \textbf{prototype} trò chơi 3D chạy trên nền tảng PC. Trò chơi phải chứng minh được tính liên kết chặt chẽ vòng lặp gameplay cốt lõi (core game loop): người chơi canh tác nông nghiệp để duy trì chỉ số sinh tồn và tạo ra tài nguyên năng lượng, từ đó nâng cấp hệ thống phòng thủ để chống chọi với hiểm họa ban đêm.
+
+Phạm vi giới hạn của dự án bao gồm:
+\begin{itemize}
+    \item \textbf{Môi trường:} Thiết kế một khu vực bản đồ chính (nông trại kiêm căn cứ của người chơi) và các khu vực làng phụ cận để thực hiện cơ chế giao dịch với NPC.
+    \item \textbf{Nội dung Gameplay:} Triển khai từ 3-4 loại cây trồng, 3-4 công trình phòng thủ, và 2-3 loại quái vật có hành vi tấn công vào ban đêm.
+    \item \textbf{Kỹ thuật:} Tập trung tối ưu hóa các hệ thống cốt lõi hoạt động ổn định, chưa đặt nặng việc sản xuất số lượng lớn (mass production) về mặt tài nguyên đồ họa hay cốt truyện chuyên sâu.
+\end{itemize}
+
+\section{Định hướng giải pháp}
+\label{section:1.3}
+Từ việc xác định rõ nhiệm vụ cần giải quyết ở phần \ref {section:1.2}, định hướng giải pháp của đồ án được xác định rõ ràng như sau:
+
+Về phương pháp và công nghệ, trò chơi được lựa chọn phát triển trên nền tảng \textbf{Unity Engine} sử dụng ngôn ngữ lập trình \textbf{C\#}. Dự án định hướng theo phong cách đồ họa \textbf{Low-poly 3D} nhằm tối ưu hóa hiệu suất xử lý trên PC và phù hợp với quy mô nhân lực hiện tại. Bên cạnh đó, hệ thống gameplay sẽ áp dụng chặt chẽ tư duy thiết kế hướng đối tượng kết hợp với kiến trúc dạng mô-đun.
+
+Đối với việc mô tả giải pháp, hệ thống trò chơi được chia thành các hệ thống con hoạt động độc lập bao gồm Hệ thống Trồng trọt (Farming System), Hệ thống Sinh tồn (Survival System), Hệ thống Phòng thủ (Defense System), Hệ thống Quản lý năng lượng (Energy Management System), Hệ thống Giao dịch (Trading System), và Hệ thống Nâng cấp xe Rover (Rover Upgrade System). Các mô-đun này sẽ giao tiếp với nhau thông qua một bộ quản lý trung tâm (Game Manager) dựa trên cơ chế hướng sự kiện nhằm đảm bảo tính độc lập nhưng vẫn liên kết chặt chẽ về mặt logic vận hành.
+
+Xét về đóng góp chính của đồ án, nghiên cứu đã xây dựng thành công một prototype game 3D hoàn chỉnh và vận hành mượt mà vòng lặp gameplay cốt lõi. Sản phẩm này đồng thời chứng minh được tính khả thi của việc tích hợp hệ thống quản lý năng lượng đóng vai trò làm cầu nối logic giữa hoạt động sản xuất nông nghiệp tại nông trại và khả năng phòng thủ quân sự vào ban đêm.
+
+\section{Bố cục đồ án}
+\label{section:1.4}
+Phần còn lại của báo cáo đồ án tốt nghiệp này được tổ chức như sau.
+
+Chương 2 trình bày về công tác khảo sát hiện trạng các dòng game mô phỏng sinh tồn, phân tích chi tiết yêu cầu người dùng, phân rã các biểu đồ use case tổng quát và đặc tả các quy trình nghiệp vụ cốt lõi của trò chơi.
+
+Trong Chương 3, em giới thiệu về nền tảng lý thuyết và công nghệ sử dụng, trọng tâm là kiến trúc cấu trúc của Unity Engine và các thuật toán AI tìm đường đơn giản ứng dụng cho quái vật tấn công ban đêm.
+
+Chương 4 tập trung vào phần phân tích thiết kế kiến trúc hệ thống, thiết kế chi tiết các gói mô-đun gameplay, sơ đồ lớp (class diagram), cấu trúc lưu trữ dữ liệu trạng thái game, đồng thời minh họa kết quả đạt được của prototype và kiểm thử hệ thống.
+
+Chương 5 thảo luận và đánh giá sâu về các giải pháp kỹ thuật nổi bật đã áp dụng, cụ thể là giải pháp thiết kế mô-đun quản lý năng lượng tuần hoàn và thuật toán cân bằng độ khó của các đợt tấn công theo tiến trình nâng cấp của người chơi.
+
+Cuối cùng, Chương 6 đưa ra những kết luận quan trọng về kết quả đạt được của dự án, tự đánh giá những hạn chế còn tồn tại của prototype và đề xuất hướng phát triển mở rộng tính năng trong tương lai.
+
+\end{document}

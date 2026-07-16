@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 51f3433b374801146ac2ffe3d57e1724, type: 3}
+  m_Name: NavigationSyncCore
+  m_EditorClassIdentifier: Assembly-CSharp::InventoryItem
+  icon: {fileID: 21300000, guid: e3000000000000000000000000000008, type: 3}
+  itemPrefab: {fileID: 7824058155713527452, guid: 2abe65579488bc94792e80eb5377462b, type: 3}
+  type: 2
+  itemName: Navigation Sync Core
+  itemDescription: A synchronized processor that translates radar telemetry into
+    engine control data.
+  maxItemsCount: 8
